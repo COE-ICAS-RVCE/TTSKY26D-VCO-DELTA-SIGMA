@@ -1,0 +1,1859 @@
+* NGSPICE file created from ring_pair_tt.ext - technology: sky130A
+
+.subckt ring_pair_tt tapN[0] tapP[0] tapN[1] tapP[1] tapN[2] tapP[2] tapN[3] tapP[3] tapN[4] tapP[4]
++ tapN[5] tapP[5] tapN[6] tapP[6] tapN[7] tapP[7] tapN[8] tapP[8] tapN[9] tapP[9]
++ tapN[10] tapP[10] tapN[11] tapP[11] tapN[12] tapP[12] tapN[13] tapP[13] tapN[14] tapP[14]
++ VGND VDPWR vinp vinn
+X0 ring_pair_0/dev_pc_86/G ring_pair_0/dev_pc_85/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 tapP[10] ring_pair_0/dev_pc_74/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=12.9108 ps=150.52 w=0.42 l=0.15
+X2 ring_pair_0/dev_pc_69/G ring_pair_0/dev_pc_63/G ring_pair_0/dev_ns_37/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X3 ring_pair_0/dev_pc_53/G ring_pair_0/dev_pc_57/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X4 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_30/G ring_pair_0/dev_ns_18/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X5 tapN[8] ring_pair_0/dev_pc_41/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X6 ring_pair_0/dev_ps_37/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X7 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=1.9488 pd=18.08 as=25.8216 ps=239.56 w=0.84 l=0.5
+X8 ring_pair_0/dev_ps_15/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.4872 pd=4.52 as=0 ps=0 w=0.84 l=0.5
+X9 ring_pair_0/dev_pc_65/G ring_pair_0/dev_pc_69/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X10 tapP[1] ring_pair_0/dev_pc_53/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X11 ring_pair_0/dev_pc_7/G ring_pair_0/dev_pc_6/G ring_pair_0/dev_nc_6/D VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X12 tapN[3] ring_pair_0/dev_pc_20/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X13 ring_pair_0/dev_pc_32/G ring_pair_0/dev_pc_36/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X14 ring_pair_0/dev_pc_43/G ring_pair_0/dev_pc_42/G ring_pair_0/dev_ns_22/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X15 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=1.9488 pd=18.08 as=0 ps=0 w=0.84 l=0.5
+X16 tapP[8] ring_pair_0/dev_pc_86/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X17 ring_pair_0/dev_pc_81/G ring_pair_0/dev_pc_75/G ring_pair_0/dev_ns_41/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X18 ring_pair_0/dev_ps_38/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.4872 pd=4.52 as=0 ps=0 w=0.84 l=0.5
+X19 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X20 ring_pair_0/dev_ps_16/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.4872 pd=4.52 as=0 ps=0 w=0.84 l=0.5
+X21 ring_pair_0/dev_pc_8/G ring_pair_0/dev_pc_7/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X22 ring_pair_0/dev_ps_8/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.4872 pd=4.52 as=0 ps=0 w=0.84 l=0.5
+X23 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_87/G ring_pair_0/dev_ns_45/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X24 ring_pair_0/dev_pc_77/G ring_pair_0/dev_pc_81/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X25 tapP[3] ring_pair_0/dev_pc_65/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X26 ring_pair_0/dev_pc_55/G ring_pair_0/dev_pc_61/G ring_pair_0/dev_ns_34/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X27 ring_pair_0/dev_pc_11/G ring_pair_0/dev_pc_9/S VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X28 ring_pair_0/dev_pc_22/G ring_pair_0/dev_pc_28/G ring_pair_0/dev_ns_15/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X29 tapN[5] ring_pair_0/dev_pc_32/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X30 ring_pair_0/dev_pc_44/G ring_pair_0/dev_pc_43/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X31 ring_pair_0/dev_ps_39/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.4872 pd=4.52 as=0 ps=0 w=0.84 l=0.5
+X32 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X33 ring_pair_0/dev_ps_17/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.4872 pd=4.52 as=0 ps=0 w=0.84 l=0.5
+X34 tapN[1] ring_pair_0/dev_pc_8/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X35 ring_pair_0/dev_ps_9/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.4872 pd=4.52 as=0 ps=0 w=0.84 l=0.5
+X36 ring_pair_0/dev_pc_89/G ring_pair_0/dev_pc_88/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X37 tapP[5] ring_pair_0/dev_pc_77/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X38 ring_pair_0/dev_pc_67/G ring_pair_0/dev_pc_73/G ring_pair_0/dev_ns_38/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X39 ring_pair_0/dev_pc_56/G ring_pair_0/dev_pc_55/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X40 tapN[13] ring_pair_0/dev_pc_11/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X41 ring_pair_0/dev_pc_23/G ring_pair_0/dev_pc_22/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X42 ring_pair_0/dev_pc_34/G ring_pair_0/dev_pc_40/G ring_pair_0/dev_ns_19/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X43 tapN[7] ring_pair_0/dev_pc_44/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X44 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X45 ring_pair_0/dev_ps_18/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.4872 pd=4.52 as=0 ps=0 w=0.84 l=0.5
+X46 tapP[7] ring_pair_0/dev_pc_89/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X47 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_85/G ring_pair_0/dev_ns_42/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X48 ring_pair_0/dev_pc_68/G ring_pair_0/dev_pc_67/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X49 tapP[13] ring_pair_0/dev_pc_56/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X50 ring_pair_0/dev_pc_51/G ring_pair_0/dev_pc_49/G ring_pair_0/dev_ns_31/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X51 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_9/G ring_pair_0/dev_nc_9/D VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X52 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_7/G ring_pair_0/dev_ns_12/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X53 tapN[11] ring_pair_0/dev_pc_23/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X54 ring_pair_0/dev_pc_35/G ring_pair_0/dev_pc_34/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X55 ring_pair_0/dev_ps_19/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.4872 pd=4.52 as=0 ps=0 w=0.84 l=0.5
+X56 ring_pair_0/dev_pc_80/G ring_pair_0/dev_pc_79/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X57 tapP[11] ring_pair_0/dev_pc_68/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X58 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_57/G ring_pair_0/dev_ns_35/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X59 ring_pair_0/dev_pc_47/G ring_pair_0/dev_pc_51/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X60 ring_pair_0/dev_pc_14/G ring_pair_0/dev_pc_18/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X61 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_24/G ring_pair_0/dev_ns_16/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X62 tapN[9] ring_pair_0/dev_pc_35/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X63 ring_pair_0/dev_ps_9/G vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X64 ring_pair_0/dev_pc_75/G ring_pair_0/dev_pc_69/G ring_pair_0/dev_ns_39/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X65 ring_pair_0/dev_pc_59/G ring_pair_0/dev_pc_63/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X66 tapP[0] ring_pair_0/dev_pc_47/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X67 tapN[2] ring_pair_0/dev_pc_14/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X68 ring_pair_0/dev_pc_26/G ring_pair_0/dev_pc_30/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X69 ring_pair_0/dev_pc_42/G ring_pair_0/dev_pc_36/G ring_pair_0/dev_ns_20/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X70 ring_pair_0/dev_ps_9/G vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0.9744 pd=11.36 as=0 ps=0 w=0.42 l=0.5
+X71 tapP[2] ring_pair_0/dev_pc_59/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X72 ring_pair_0/dev_pc_49/G ring_pair_0/dev_pc_55/G ring_pair_0/dev_ns_32/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X73 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_22/G ring_pair_0/dev_ns_13/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X74 tapN[4] ring_pair_0/dev_pc_26/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X75 ring_pair_0/dev_pc_38/G ring_pair_0/dev_pc_42/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X76 ring_pair_0/dev_ps_9/G vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X77 ring_pair_0/dev_pc_50/G ring_pair_0/dev_pc_49/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X78 ring_pair_0/dev_pc_17/G ring_pair_0/dev_pc_9/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X79 ring_pair_0/dev_pc_28/G ring_pair_0/dev_pc_34/G ring_pair_0/dev_ns_17/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X80 tapN[6] ring_pair_0/dev_pc_38/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X81 ring_pair_0/dev_ps_9/G vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X82 tapP[9] ring_pair_0/dev_pc_80/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.15
+X83 tapN[12] ring_pair_0/dev_pc_17/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X84 ring_pair_0/dev_pc_29/G ring_pair_0/dev_pc_28/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X85 ring_pair_0/dev_pc_40/G ring_pair_0/dev_pc_43/G ring_pair_0/dev_ns_21/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X86 ring_pair_0/dev_ps_9/G vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X87 ring_pair_0/dev_pc_87/G ring_pair_0/dev_pc_81/G ring_pair_0/dev_ps_43/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X88 ring_pair_0/dev_pc_71/G ring_pair_0/dev_pc_75/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X89 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_18/G ring_pair_0/dev_ns_14/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.2436 ps=2.84 w=0.42 l=0.15
+X90 tapN[10] ring_pair_0/dev_pc_29/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X91 ring_pair_0/dev_ps_9/G vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X92 ring_pair_0/dev_pc_83/G ring_pair_0/dev_pc_87/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X93 tapP[4] ring_pair_0/dev_pc_71/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X94 ring_pair_0/dev_pc_61/G ring_pair_0/dev_pc_67/G ring_pair_0/dev_ps_36/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X95 ring_pair_0/dev_pc_20/G ring_pair_0/dev_pc_24/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X96 ring_pair_0/dev_ps_9/G vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X97 tapP[6] ring_pair_0/dev_pc_83/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X98 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_79/G ring_pair_0/dev_ps_40/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X99 ring_pair_0/dev_pc_62/G ring_pair_0/dev_pc_61/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X100 tapP[14] ring_pair_0/dev_pc_50/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X101 ring_pair_0/dev_ps_9/G vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X102 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_88/G ring_pair_0/dev_ps_44/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X103 ring_pair_0/dev_pc_74/G ring_pair_0/dev_pc_73/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X104 tapP[12] ring_pair_0/dev_pc_62/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X105 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_51/G ring_pair_0/dev_ps_33/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X106 ring_pair_0/dev_pc_41/G ring_pair_0/dev_pc_40/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X107 ring_pair_0/dev_ns_8/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.84 as=0 ps=0 w=0.42 l=0.5
+X108 ring_pair_0/dev_pc_86/G ring_pair_0/dev_pc_85/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X109 tapP[10] ring_pair_0/dev_pc_74/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X110 ring_pair_0/dev_pc_69/G ring_pair_0/dev_pc_63/G ring_pair_0/dev_ps_37/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X111 ring_pair_0/dev_pc_53/G ring_pair_0/dev_pc_57/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X112 tapN[8] ring_pair_0/dev_pc_41/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X113 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_30/G ring_pair_0/dev_ps_18/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X114 ring_pair_0/dev_ns_9/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.84 as=0 ps=0 w=0.42 l=0.5
+X115 ring_pair_0/dev_ns_40/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.84 as=0 ps=0 w=0.42 l=0.5
+X116 tapP[8] ring_pair_0/dev_pc_86/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X117 ring_pair_0/dev_pc_81/G ring_pair_0/dev_pc_75/G ring_pair_0/dev_ps_41/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X118 ring_pair_0/dev_pc_65/G ring_pair_0/dev_pc_69/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X119 tapP[1] ring_pair_0/dev_pc_53/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X120 ring_pair_0/dev_pc_43/G ring_pair_0/dev_pc_42/G ring_pair_0/dev_ps_22/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X121 ring_pair_0/dev_pc_32/G ring_pair_0/dev_pc_36/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X122 tapN[3] ring_pair_0/dev_pc_20/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X123 ring_pair_0/dev_ns_41/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X124 ring_pair_0/dev_ps_45/G vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0.9744 pd=11.36 as=0 ps=0 w=0.42 l=0.5
+X125 tapP[3] ring_pair_0/dev_pc_65/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X126 ring_pair_0/dev_pc_55/G ring_pair_0/dev_pc_61/G ring_pair_0/dev_ps_34/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X127 ring_pair_0/dev_pc_44/G ring_pair_0/dev_pc_43/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X128 tapN[5] ring_pair_0/dev_pc_32/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X129 ring_pair_0/dev_pc_22/G ring_pair_0/dev_pc_28/G ring_pair_0/dev_ps_15/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X130 ring_pair_0/dev_pc_11/G ring_pair_0/dev_pc_9/S VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X131 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_87/G ring_pair_0/dev_ps_45/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X132 ring_pair_0/dev_pc_77/G ring_pair_0/dev_pc_81/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X133 ring_pair_0/dev_ns_42/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X134 ring_pair_0/dev_ns_31/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X135 ring_pair_0/dev_ns_20/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X136 ring_pair_0/dev_pc_89/G ring_pair_0/dev_pc_88/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X137 tapP[5] ring_pair_0/dev_pc_77/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X138 ring_pair_0/dev_pc_67/G ring_pair_0/dev_pc_73/G ring_pair_0/dev_ps_38/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X139 ring_pair_0/dev_pc_56/G ring_pair_0/dev_pc_55/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X140 tapN[7] ring_pair_0/dev_pc_44/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X141 ring_pair_0/dev_pc_34/G ring_pair_0/dev_pc_40/G ring_pair_0/dev_ps_19/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X142 ring_pair_0/dev_pc_23/G ring_pair_0/dev_pc_22/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X143 tapN[13] ring_pair_0/dev_pc_11/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X144 ring_pair_0/dev_ns_43/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.84 as=0 ps=0 w=0.42 l=0.5
+X145 ring_pair_0/dev_ns_32/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X146 ring_pair_0/dev_nc_6/D vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X147 ring_pair_0/dev_ns_21/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X148 tapP[7] ring_pair_0/dev_pc_89/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X149 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_85/G ring_pair_0/dev_ps_42/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X150 ring_pair_0/dev_pc_68/G ring_pair_0/dev_pc_67/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X151 tapP[13] ring_pair_0/dev_pc_56/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X152 ring_pair_0/dev_pc_51/G ring_pair_0/dev_pc_49/G ring_pair_0/dev_ps_31/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X153 ring_pair_0/dev_pc_35/G ring_pair_0/dev_pc_34/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X154 tapN[11] ring_pair_0/dev_pc_23/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X155 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_7/G ring_pair_0/dev_ps_12/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X156 ring_pair_0/dev_ns_44/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.84 as=0 ps=0 w=0.42 l=0.5
+X157 ring_pair_0/dev_ns_33/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.84 as=0 ps=0 w=0.42 l=0.5
+X158 ring_pair_0/dev_nc_9/D vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X159 ring_pair_0/dev_ns_22/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X160 ring_pair_0/dev_pc_80/G ring_pair_0/dev_pc_79/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X161 tapP[11] ring_pair_0/dev_pc_68/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X162 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_57/G ring_pair_0/dev_ps_35/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X163 ring_pair_0/dev_pc_47/G ring_pair_0/dev_pc_51/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X164 tapN[9] ring_pair_0/dev_pc_35/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X165 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_24/G ring_pair_0/dev_ps_16/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X166 ring_pair_0/dev_pc_14/G ring_pair_0/dev_pc_18/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X167 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_4/G ring_pair_0/dev_ps_8/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X168 ring_pair_0/dev_ns_45/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X169 ring_pair_0/dev_ns_34/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X170 ring_pair_0/dev_ps_45/G vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X171 ring_pair_0/dev_ns_12/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X172 ring_pair_0/dev_pc_75/G ring_pair_0/dev_pc_69/G ring_pair_0/dev_ps_39/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X173 ring_pair_0/dev_pc_59/G ring_pair_0/dev_pc_63/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X174 tapP[0] ring_pair_0/dev_pc_47/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X175 ring_pair_0/dev_pc_42/G ring_pair_0/dev_pc_36/G ring_pair_0/dev_ps_20/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X176 ring_pair_0/dev_pc_26/G ring_pair_0/dev_pc_30/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X177 tapN[2] ring_pair_0/dev_pc_14/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X178 ring_pair_0/dev_pc_2/G ring_pair_0/dev_pc_6/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X179 ring_pair_0/dev_ns_35/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X180 ring_pair_0/dev_ps_45/G vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X181 ring_pair_0/dev_ns_13/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X182 tapP[2] ring_pair_0/dev_pc_59/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X183 ring_pair_0/dev_pc_49/G ring_pair_0/dev_pc_55/G ring_pair_0/dev_ps_32/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X184 ring_pair_0/dev_pc_38/G ring_pair_0/dev_pc_42/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X185 tapN[4] ring_pair_0/dev_pc_26/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X186 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_22/G ring_pair_0/dev_ps_13/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X187 tapN[0] ring_pair_0/dev_pc_2/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X188 ring_pair_0/dev_ns_36/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.84 as=0 ps=0 w=0.42 l=0.5
+X189 ring_pair_0/dev_ps_45/G vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X190 ring_pair_0/dev_ns_14/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X191 ring_pair_0/dev_pc_50/G ring_pair_0/dev_pc_49/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X192 tapN[6] ring_pair_0/dev_pc_38/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X193 ring_pair_0/dev_pc_28/G ring_pair_0/dev_pc_34/G ring_pair_0/dev_ps_17/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X194 ring_pair_0/dev_pc_17/G ring_pair_0/dev_pc_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X195 ring_pair_0/dev_pc_4/G ring_pair_0/dev_pc_9/S ring_pair_0/dev_ps_9/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X196 ring_pair_0/dev_ns_37/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X197 ring_pair_0/dev_ps_45/G vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X198 ring_pair_0/dev_ns_15/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X199 ring_pair_0/dev_pc_40/G ring_pair_0/dev_pc_43/G ring_pair_0/dev_ps_21/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X200 ring_pair_0/dev_pc_29/G ring_pair_0/dev_pc_28/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X201 tapN[12] ring_pair_0/dev_pc_17/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X202 ring_pair_0/dev_pc_5/G ring_pair_0/dev_pc_4/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X203 ring_pair_0/dev_ns_38/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X204 ring_pair_0/dev_ps_45/G vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X205 ring_pair_0/dev_ns_16/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X206 tapN[10] ring_pair_0/dev_pc_29/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X207 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_18/G ring_pair_0/dev_ps_14/S VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X208 tapN[14] ring_pair_0/dev_pc_5/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X209 ring_pair_0/dev_ns_39/S vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X210 ring_pair_0/dev_ps_45/G vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X211 ring_pair_0/dev_ns_17/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X212 ring_pair_0/dev_pc_20/G ring_pair_0/dev_pc_24/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X213 ring_pair_0/dev_pc_7/G ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_6/D VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X214 ring_pair_0/dev_ps_45/G vinp VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X215 ring_pair_0/dev_ns_18/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X216 ring_pair_0/dev_pc_8/G ring_pair_0/dev_pc_7/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X217 ring_pair_0/dev_ns_19/S vinn VGND VGND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.42 l=0.5
+X218 tapN[1] ring_pair_0/dev_pc_8/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15
+X219 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_9/D VDPWR sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.4872 ps=4.52 w=0.84 l=0.15
+X220 ring_pair_0/dev_ps_40/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X221 ring_pair_0/dev_ps_41/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X222 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X223 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X224 ring_pair_0/dev_ps_42/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X225 ring_pair_0/dev_ps_31/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X226 ring_pair_0/dev_ps_20/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X227 tapP[9] ring_pair_0/dev_pc_80/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X228 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_4/G ring_pair_0/dev_ns_8/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X229 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X230 ring_pair_0/dev_ps_43/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X231 ring_pair_0/dev_ps_32/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X232 ring_pair_0/dev_ps_21/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X233 ring_pair_0/dev_pc_6/D ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X234 ring_pair_0/dev_pc_2/G ring_pair_0/dev_pc_6/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X235 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X236 ring_pair_0/dev_pc_87/G ring_pair_0/dev_pc_81/G ring_pair_0/dev_ns_43/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X237 ring_pair_0/dev_pc_71/G ring_pair_0/dev_pc_75/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X238 ring_pair_0/dev_ps_44/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X239 ring_pair_0/dev_ps_33/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X240 ring_pair_0/dev_ps_22/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X241 ring_pair_0/dev_pc_9/D ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X242 ring_pair_0/dev_pc_83/G ring_pair_0/dev_pc_87/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X243 tapP[4] ring_pair_0/dev_pc_71/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X244 ring_pair_0/dev_pc_61/G ring_pair_0/dev_pc_67/G ring_pair_0/dev_ns_36/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X245 tapN[0] ring_pair_0/dev_pc_2/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X246 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X247 ring_pair_0/dev_ps_45/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X248 ring_pair_0/dev_ps_34/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X249 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X250 ring_pair_0/dev_ps_12/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X251 ring_pair_0/dev_pc_4/G ring_pair_0/dev_pc_9/S ring_pair_0/dev_ns_9/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X252 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X253 tapP[6] ring_pair_0/dev_pc_83/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X254 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_79/G ring_pair_0/dev_ns_40/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X255 ring_pair_0/dev_pc_62/G ring_pair_0/dev_pc_61/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X256 tapP[14] ring_pair_0/dev_pc_50/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X257 ring_pair_0/dev_ps_35/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X258 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X259 ring_pair_0/dev_ps_13/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X260 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_88/G ring_pair_0/dev_ns_44/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X261 ring_pair_0/dev_pc_74/G ring_pair_0/dev_pc_73/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X262 tapP[12] ring_pair_0/dev_pc_62/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X263 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_51/G ring_pair_0/dev_ns_33/S VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X264 ring_pair_0/dev_pc_5/G ring_pair_0/dev_pc_4/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X265 ring_pair_0/dev_pc_41/G ring_pair_0/dev_pc_40/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X266 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X267 ring_pair_0/dev_ps_36/S ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X268 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_45/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X269 ring_pair_0/dev_ps_14/S ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+X270 tapN[14] ring_pair_0/dev_pc_5/G VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X271 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_9/G VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.5
+C0 ring_pair_0/dev_pc_87/G ring_pair_0/dev_pc_80/G 0
+C1 ring_pair_0/dev_pc_43/G ring_pair_0/dev_ps_9/G 0.0725f
+C2 ring_pair_0/dev_pc_18/G ring_pair_0/dev_ns_14/S 0.0239f
+C3 tapP[1] ring_pair_0/dev_pc_61/G 0.02468f
+C4 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_62/G 0.00108f
+C5 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_57/G 0.00206f
+C6 ring_pair_0/dev_pc_5/G ring_pair_0/dev_ps_9/G 0.02125f
+C7 ring_pair_0/dev_ps_42/S ring_pair_0/dev_ns_42/S 0.00667f
+C8 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_87/G 0
+C9 ring_pair_0/dev_ps_18/S vinp 0
+C10 ring_pair_0/dev_ps_43/S ring_pair_0/dev_ns_43/S 0.00667f
+C11 ring_pair_0/dev_pc_73/G tapP[10] 0.00145f
+C12 tapN[3] VDPWR 0.24196f
+C13 ring_pair_0/dev_pc_62/G tapN[12] 0.00237f
+C14 ring_pair_0/dev_ns_21/S vinp 0
+C15 ring_pair_0/dev_pc_61/G ring_pair_0/dev_pc_7/G 0
+C16 ring_pair_0/dev_pc_32/G ring_pair_0/dev_pc_77/G 0.00507f
+C17 ring_pair_0/dev_pc_69/G ring_pair_0/dev_pc_67/G 0.438f
+C18 ring_pair_0/dev_pc_32/G VDPWR 0.50088f
+C19 tapP[7] vinp 0.00106f
+C20 ring_pair_0/dev_pc_34/G ring_pair_0/dev_ns_42/S 0
+C21 ring_pair_0/dev_ps_32/S VDPWR 0.2509f
+C22 ring_pair_0/dev_ns_22/S VDPWR 0.00471f
+C23 ring_pair_0/dev_pc_85/G vinp 0.0364f
+C24 ring_pair_0/dev_pc_11/G ring_pair_0/dev_pc_7/G 0.05476f
+C25 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_69/G 0.30727f
+C26 ring_pair_0/dev_ns_38/S ring_pair_0/dev_pc_69/G 0.00634f
+C27 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_17/G 0
+C28 ring_pair_0/dev_nc_9/D ring_pair_0/dev_pc_7/G 0.00634f
+C29 ring_pair_0/dev_pc_35/G ring_pair_0/dev_pc_34/G 0.18139f
+C30 ring_pair_0/dev_pc_36/G tapP[5] 0
+C31 ring_pair_0/dev_pc_68/G vinp 0.02115f
+C32 ring_pair_0/dev_pc_41/G vinp 0
+C33 ring_pair_0/dev_pc_65/G tapN[3] 0.00237f
+C34 ring_pair_0/dev_pc_36/G ring_pair_0/dev_ns_18/S 0.04306f
+C35 tapN[3] ring_pair_0/dev_pc_28/G 0.02468f
+C36 ring_pair_0/dev_pc_87/G ring_pair_0/dev_ps_45/S 0.02132f
+C37 tapP[14] ring_pair_0/dev_pc_50/G 0.31689f
+C38 ring_pair_0/dev_ps_21/S ring_pair_0/dev_pc_40/G 0.0928f
+C39 ring_pair_0/dev_pc_32/G ring_pair_0/dev_pc_28/G 0
+C40 tapP[13] vinp 0.02952f
+C41 ring_pair_0/dev_pc_7/G ring_pair_0/dev_pc_6/D 0.07959f
+C42 ring_pair_0/dev_pc_24/G ring_pair_0/dev_ps_9/G 0.04057f
+C43 ring_pair_0/dev_pc_55/G tapP[14] 0.05375f
+C44 ring_pair_0/dev_ps_19/S ring_pair_0/dev_pc_34/G 0.08728f
+C45 ring_pair_0/dev_pc_49/G vinp 0.11148f
+C46 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_53/G 0
+C47 ring_pair_0/dev_ps_42/S ring_pair_0/dev_pc_79/G 0.08728f
+C48 ring_pair_0/dev_ns_31/S vinp 0.04272f
+C49 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_75/G 0
+C50 ring_pair_0/dev_pc_81/G ring_pair_0/dev_ps_41/S 0.07959f
+C51 tapP[8] VDPWR 0.50254f
+C52 ring_pair_0/dev_ns_37/S ring_pair_0/dev_pc_67/G 0.00123f
+C53 tapN[5] ring_pair_0/dev_pc_32/G 0.31544f
+C54 ring_pair_0/dev_pc_51/G vinp 0.28436f
+C55 ring_pair_0/dev_ps_9/G tapN[10] 0.02828f
+C56 ring_pair_0/dev_pc_24/G tapN[12] 0
+C57 tapN[0] VDPWR 0.24198f
+C58 ring_pair_0/dev_pc_9/G ring_pair_0/dev_ns_36/S 0
+C59 ring_pair_0/dev_pc_9/G vinp 0.00139f
+C60 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_34/G 0.0052f
+C61 ring_pair_0/dev_pc_63/G ring_pair_0/dev_ps_36/S 0
+C62 ring_pair_0/dev_ns_44/S VDPWR 0.00471f
+C63 ring_pair_0/dev_pc_81/G VDPWR 0.68375f
+C64 ring_pair_0/dev_pc_77/G ring_pair_0/dev_pc_81/G 0.21809f
+C65 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_40/G 0.00206f
+C66 ring_pair_0/dev_pc_29/G ring_pair_0/dev_pc_24/G 0
+C67 ring_pair_0/dev_ps_45/G tapP[14] 0.1217f
+C68 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_20/G 0
+C69 ring_pair_0/dev_ps_37/S ring_pair_0/dev_pc_67/G 0.00835f
+C70 ring_pair_0/dev_pc_18/G vinp 0.00129f
+C71 ring_pair_0/dev_pc_29/G tapN[10] 0.31544f
+C72 ring_pair_0/dev_pc_67/G tapP[12] 0.05375f
+C73 ring_pair_0/dev_pc_75/G ring_pair_0/dev_ns_41/S 0.0239f
+C74 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_57/G 0
+C75 ring_pair_0/dev_pc_23/G vinp 0
+C76 ring_pair_0/dev_ns_19/S ring_pair_0/dev_pc_36/G 0.00634f
+C77 ring_pair_0/dev_ns_21/S ring_pair_0/dev_ps_21/S 0.00667f
+C78 ring_pair_0/dev_ps_20/S VDPWR 0.2509f
+C79 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_63/G 0.25006f
+C80 tapN[11] vinp 0
+C81 tapN[1] ring_pair_0/dev_pc_7/G 0.04664f
+C82 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_34/G 0.31345f
+C83 ring_pair_0/dev_ps_40/S VDPWR 0.2509f
+C84 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_2/G 0.24223f
+C85 ring_pair_0/dev_pc_4/G ring_pair_0/dev_ns_31/S 0
+C86 vinn ring_pair_0/dev_pc_20/G 0.02045f
+C87 ring_pair_0/dev_pc_4/G ring_pair_0/dev_pc_49/G 0.00516f
+C88 ring_pair_0/dev_pc_88/G tapP[6] 0.06656f
+C89 ring_pair_0/dev_pc_34/G vinn 0.03743f
+C90 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_14/G 0
+C91 ring_pair_0/dev_ns_15/S ring_pair_0/dev_ps_15/S 0.00667f
+C92 ring_pair_0/dev_pc_4/G ring_pair_0/dev_pc_51/G 0
+C93 ring_pair_0/dev_ps_16/S VDPWR 0.2509f
+C94 ring_pair_0/dev_pc_2/G ring_pair_0/dev_pc_47/G 0.00507f
+C95 ring_pair_0/dev_pc_8/G VDPWR 0.49944f
+C96 vinp ring_pair_0/dev_ns_42/S 0.04272f
+C97 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_40/G 0.21559f
+C98 vinn ring_pair_0/dev_ns_14/S 0.04272f
+C99 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_74/G 0.18202f
+C100 ring_pair_0/dev_ps_38/S VDPWR 0.2509f
+C101 ring_pair_0/dev_ns_20/S vinn 0.04272f
+C102 ring_pair_0/dev_pc_35/G vinp 0
+C103 VDPWR ring_pair_0/dev_ps_41/S 0.2509f
+C104 ring_pair_0/dev_ps_8/S VDPWR 0.2509f
+C105 ring_pair_0/dev_pc_88/G tapP[7] 0.00145f
+C106 ring_pair_0/dev_pc_87/G ring_pair_0/dev_pc_42/G 0.00523f
+C107 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_86/G 0.18202f
+C108 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_88/G 0.60191f
+C109 vinn ring_pair_0/dev_pc_2/G 0.02045f
+C110 ring_pair_0/dev_pc_40/G tapN[8] 0
+C111 tapP[3] ring_pair_0/dev_ps_38/S 0
+C112 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_59/G 0.04076f
+C113 tapP[14] ring_pair_0/dev_ps_9/G 0
+C114 ring_pair_0/dev_pc_77/G VDPWR 0.51004f
+C115 ring_pair_0/dev_pc_28/G ring_pair_0/dev_ps_16/S 0.01321f
+C116 tapN[8] tapN[7] 0.009f
+C117 ring_pair_0/dev_pc_24/G tapN[10] 0
+C118 ring_pair_0/dev_ns_33/S ring_pair_0/dev_ps_33/S 0.00667f
+C119 tapN[0] ring_pair_0/dev_ns_8/S 0
+C120 ring_pair_0/dev_ns_13/S VDPWR 0.00471f
+C121 ring_pair_0/dev_pc_86/G ring_pair_0/dev_pc_41/G 0.00507f
+C122 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_41/G 0
+C123 ring_pair_0/dev_pc_83/G ring_pair_0/dev_pc_87/G 0.23466f
+C124 vinp ring_pair_0/dev_ps_19/S 0
+C125 tapP[3] VDPWR 0.50252f
+C126 tapP[14] ring_pair_0/dev_ns_32/S 0
+C127 vinp ring_pair_0/dev_pc_80/G 0.02115f
+C128 tapP[9] ring_pair_0/dev_ps_45/G 0.12114f
+C129 ring_pair_0/dev_ns_15/S tapN[3] 0
+C130 ring_pair_0/dev_ns_45/S tapP[7] 0
+C131 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_44/S 0.07497f
+C132 ring_pair_0/dev_pc_9/S tapP[1] 0
+C133 ring_pair_0/dev_pc_26/G ring_pair_0/dev_pc_34/G 0
+C134 ring_pair_0/dev_pc_68/G ring_pair_0/dev_pc_69/G 0.05476f
+C135 ring_pair_0/dev_pc_61/G VDPWR 0.98983f
+C136 ring_pair_0/dev_pc_79/G vinp 0.03743f
+C137 ring_pair_0/dev_pc_56/G ring_pair_0/dev_pc_7/G 0
+C138 vinp tapP[11] 0.02952f
+C139 ring_pair_0/dev_pc_11/G VDPWR 0.50088f
+C140 ring_pair_0/dev_ps_18/S ring_pair_0/dev_pc_36/G 0.07959f
+C141 ring_pair_0/dev_pc_65/G VDPWR 0.51004f
+C142 ring_pair_0/dev_nc_9/D VDPWR 0.00471f
+C143 ring_pair_0/dev_pc_6/G vinp 0.00129f
+C144 ring_pair_0/dev_pc_89/G tapN[7] 0.00237f
+C145 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_7/G 0.438f
+C146 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_36/G 0
+C147 ring_pair_0/dev_pc_28/G VDPWR 0.98253f
+C148 ring_pair_0/dev_pc_63/G ring_pair_0/dev_ns_36/S 0.01005f
+C149 ring_pair_0/dev_pc_63/G vinp 0.28436f
+C150 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_87/G 0.03525f
+C151 ring_pair_0/dev_pc_38/G ring_pair_0/dev_pc_87/G 0.00292f
+C152 ring_pair_0/dev_pc_65/G tapP[3] 0.31689f
+C153 ring_pair_0/dev_pc_7/G tapN[13] 0.0765f
+C154 vinp ring_pair_0/dev_ns_39/S 0.04272f
+C155 ring_pair_0/dev_pc_11/G ring_pair_0/dev_pc_61/G 0
+C156 ring_pair_0/dev_pc_9/G ring_pair_0/dev_ps_12/S 0.01321f
+C157 ring_pair_0/dev_ns_21/S tapN[8] 0
+C158 vinp ring_pair_0/dev_pc_47/G 0.02045f
+C159 tapN[5] ring_pair_0/dev_pc_77/G 0.00237f
+C160 ring_pair_0/dev_pc_34/G ring_pair_0/dev_pc_42/G 0
+C161 ring_pair_0/dev_ps_13/S VDPWR 0.2509f
+C162 tapN[5] VDPWR 0.24196f
+C163 ring_pair_0/dev_pc_65/G ring_pair_0/dev_pc_61/G 0
+C164 vinp ring_pair_0/dev_pc_14/G 0
+C165 ring_pair_0/dev_ps_13/S ring_pair_0/dev_ns_13/S 0.00667f
+C166 ring_pair_0/dev_pc_41/G ring_pair_0/dev_pc_36/G 0
+C167 ring_pair_0/dev_pc_49/G ring_pair_0/dev_pc_53/G 0
+C168 ring_pair_0/dev_ps_14/S ring_pair_0/dev_ns_14/S 0.00667f
+C169 ring_pair_0/dev_pc_30/G vinp 0.00129f
+C170 VDPWR ring_pair_0/dev_pc_6/D 0.2509f
+C171 ring_pair_0/dev_pc_44/G VDPWR 0.49611f
+C172 ring_pair_0/dev_pc_51/G ring_pair_0/dev_pc_53/G 0.05175f
+C173 ring_pair_0/dev_ps_33/S tapP[1] 0
+C174 ring_pair_0/dev_pc_18/G ring_pair_0/dev_ps_12/S 0.07959f
+C175 ring_pair_0/dev_ns_20/S ring_pair_0/dev_pc_42/G 0.04306f
+C176 ring_pair_0/dev_ps_8/S ring_pair_0/dev_ns_8/S 0.00667f
+C177 ring_pair_0/dev_ns_16/S ring_pair_0/dev_ps_16/S 0.00667f
+C178 tapP[4] vinp 0.02882f
+C179 ring_pair_0/dev_pc_41/G tapN[8] 0.31544f
+C180 ring_pair_0/dev_ps_40/S ring_pair_0/dev_ns_40/S 0.00667f
+C181 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_69/G 0
+C182 tapP[5] ring_pair_0/dev_pc_81/G 0.04634f
+C183 ring_pair_0/dev_ns_43/S ring_pair_0/dev_pc_87/G 0.04306f
+C184 ring_pair_0/dev_ps_39/S VDPWR 0.2509f
+C185 tapP[7] ring_pair_0/dev_pc_89/G 0.31689f
+C186 tapN[1] ring_pair_0/dev_pc_8/G 0.3151f
+C187 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_89/G 0
+C188 tapP[9] ring_pair_0/dev_ps_9/G 0
+C189 ring_pair_0/dev_pc_20/G ring_pair_0/dev_pc_22/G 0.05047f
+C190 ring_pair_0/dev_pc_23/G ring_pair_0/dev_pc_69/G 0
+C191 vinp ring_pair_0/dev_pc_59/G 0.02045f
+C192 ring_pair_0/dev_ns_8/S VDPWR 0.00471f
+C193 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_50/G 0
+C194 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_4/G 0.33251f
+C195 tapP[9] ring_pair_0/dev_pc_75/G 0
+C196 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_36/S 0.07497f
+C197 tapP[0] vinp 0.02882f
+C198 ring_pair_0/dev_pc_57/G tapP[2] 0.00544f
+C199 ring_pair_0/dev_ps_42/S ring_pair_0/dev_ps_45/G 0.07497f
+C200 tapN[4] ring_pair_0/dev_pc_34/G 0.02468f
+C201 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_55/G 0.438f
+C202 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_81/G 0
+C203 ring_pair_0/dev_pc_22/G ring_pair_0/dev_ns_14/S 0.00123f
+C204 ring_pair_0/dev_pc_4/G ring_pair_0/dev_pc_47/G 0
+C205 ring_pair_0/dev_ps_17/S VDPWR 0.2509f
+C206 vinp ring_pair_0/dev_pc_71/G 0.02045f
+C207 ring_pair_0/dev_pc_38/G ring_pair_0/dev_pc_34/G 0
+C208 ring_pair_0/dev_pc_32/G ring_pair_0/dev_pc_40/G 0
+C209 ring_pair_0/dev_ns_16/S VDPWR 0.00471f
+C210 ring_pair_0/dev_pc_9/S tapN[0] 0.02468f
+C211 vinp tapN[2] 0
+C212 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_87/G 0.0014f
+C213 tapN[1] VDPWR 0.24196f
+C214 ring_pair_0/dev_pc_57/G ring_pair_0/dev_ns_34/S 0.00634f
+C215 ring_pair_0/dev_ns_33/S ring_pair_0/dev_pc_51/G 0.0239f
+C216 ring_pair_0/dev_ns_40/S VDPWR 0.00471f
+C217 ring_pair_0/dev_pc_4/G vinn 0.11148f
+C218 ring_pair_0/dev_pc_18/G ring_pair_0/dev_ns_37/S 0
+C219 ring_pair_0/dev_ns_22/S tapN[7] 0
+C220 ring_pair_0/dev_pc_57/G ring_pair_0/dev_ps_45/G 0.04011f
+C221 ring_pair_0/dev_pc_26/G vinp 0
+C222 ring_pair_0/dev_ps_9/S VDPWR 0.2509f
+C223 ring_pair_0/dev_ps_40/S ring_pair_0/dev_pc_73/G 0.0928f
+C224 ring_pair_0/dev_ps_17/S ring_pair_0/dev_pc_28/G 0.0928f
+C225 tapP[5] ring_pair_0/dev_ps_41/S 0
+C226 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_80/G 0
+C227 ring_pair_0/dev_ns_22/S ring_pair_0/dev_ps_22/S 0.00667f
+C228 ring_pair_0/dev_ns_16/S ring_pair_0/dev_pc_28/G 0
+C229 tapP[0] ring_pair_0/dev_pc_4/G 0
+C230 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_79/G 0.00215f
+C231 ring_pair_0/dev_pc_43/G ring_pair_0/dev_pc_87/G 0.00223f
+C232 ring_pair_0/dev_pc_67/G ring_pair_0/dev_ps_38/S 0.08728f
+C233 ring_pair_0/dev_pc_79/G tapP[10] 0.05375f
+C234 ring_pair_0/dev_pc_35/G ring_pair_0/dev_pc_36/G 0.05476f
+C235 vinp ring_pair_0/dev_ps_14/S 0
+C236 ring_pair_0/dev_ns_17/S VDPWR 0.00471f
+C237 tapP[5] VDPWR 0.50252f
+C238 ring_pair_0/dev_pc_77/G tapP[5] 0.31689f
+C239 ring_pair_0/dev_pc_18/G tapP[12] 0
+C240 ring_pair_0/dev_ns_40/S ring_pair_0/dev_pc_28/G 0
+C241 vinp ring_pair_0/dev_pc_42/G 0.00107f
+C242 ring_pair_0/dev_ns_38/S ring_pair_0/dev_ps_38/S 0.00667f
+C243 ring_pair_0/dev_pc_73/G ring_pair_0/dev_ps_38/S 0.02149f
+C244 ring_pair_0/dev_ns_15/S VDPWR 0.00471f
+C245 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_69/G 0
+C246 ring_pair_0/dev_ns_18/S VDPWR 0.00471f
+C247 tapP[11] ring_pair_0/dev_pc_69/G 0.0756f
+C248 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_8/G 0.05047f
+C249 ring_pair_0/dev_pc_67/G VDPWR 0.83503f
+C250 tapP[13] tapP[1] 0.00602f
+C251 tapN[9] ring_pair_0/dev_pc_34/G 0
+C252 ring_pair_0/dev_pc_40/G ring_pair_0/dev_ns_44/S 0
+C253 ring_pair_0/dev_pc_40/G ring_pair_0/dev_pc_81/G 0
+C254 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_77/G 0
+C255 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_20/G 0.02125f
+C256 tapN[14] vinp 0
+C257 ring_pair_0/dev_ns_20/S tapN[6] 0
+C258 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_34/G 0.17675f
+C259 ring_pair_0/dev_pc_73/G VDPWR 0.98983f
+C260 ring_pair_0/dev_ns_38/S VDPWR 0.00471f
+C261 vinp ring_pair_0/dev_pc_50/G 0.02045f
+C262 ring_pair_0/dev_pc_83/G vinp 0.02045f
+C263 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_69/G 0.25793f
+C264 ring_pair_0/dev_pc_36/G ring_pair_0/dev_ps_19/S 0.00123f
+C265 ring_pair_0/dev_pc_75/G ring_pair_0/dev_pc_34/G 0
+C266 ring_pair_0/dev_pc_51/G tapP[1] 0.00574f
+C267 tapP[3] ring_pair_0/dev_pc_67/G 0.04787f
+C268 ring_pair_0/dev_pc_69/G ring_pair_0/dev_ns_39/S 0.02018f
+C269 tapP[13] ring_pair_0/dev_pc_7/G 0
+C270 vinp tapP[2] 0.02882f
+C271 ring_pair_0/dev_pc_30/G tapP[10] 0
+C272 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_80/G 0
+C273 ring_pair_0/dev_pc_56/G VDPWR 0.51004f
+C274 ring_pair_0/dev_pc_55/G vinp 0.03743f
+C275 tapP[8] tapP[6] 0.00602f
+C276 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_53/G 0
+C277 ring_pair_0/dev_pc_88/G ring_pair_0/dev_ps_45/S 0.08794f
+C278 ring_pair_0/dev_pc_61/G ring_pair_0/dev_pc_67/G 0.29336f
+C279 ring_pair_0/dev_pc_73/G tapP[3] 0.02468f
+C280 ring_pair_0/dev_ps_35/S VDPWR 0.2509f
+C281 ring_pair_0/dev_ps_43/S ring_pair_0/dev_pc_87/G 0.07959f
+C282 ring_pair_0/dev_ns_17/S ring_pair_0/dev_pc_28/G 0.04389f
+C283 tapP[3] ring_pair_0/dev_ns_38/S 0
+C284 ring_pair_0/dev_pc_22/G ring_pair_0/dev_ns_36/S 0
+C285 ring_pair_0/dev_pc_57/G ring_pair_0/dev_ps_9/G 0.00162f
+C286 vinp ring_pair_0/dev_pc_22/G 0.0014f
+C287 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_79/G 0
+C288 ring_pair_0/dev_pc_9/S VDPWR 0.82669f
+C289 ring_pair_0/dev_ns_15/S ring_pair_0/dev_pc_28/G 0.01384f
+C290 tapP[4] tapP[10] 0.00602f
+C291 ring_pair_0/dev_pc_51/G ring_pair_0/dev_pc_7/G 0.00206f
+C292 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_69/G 0.00206f
+C293 ring_pair_0/dev_pc_65/G ring_pair_0/dev_pc_67/G 0.05047f
+C294 ring_pair_0/dev_ps_20/S ring_pair_0/dev_pc_40/G 0.01321f
+C295 tapN[12] ring_pair_0/dev_ns_14/S 0
+C296 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_7/G 0.30727f
+C297 ring_pair_0/dev_pc_29/G ring_pair_0/dev_pc_34/G 0.05565f
+C298 tapN[13] VDPWR 0.24198f
+C299 tapN[4] vinp 0
+C300 ring_pair_0/dev_pc_65/G ring_pair_0/dev_pc_73/G 0
+C301 ring_pair_0/dev_pc_28/G ring_pair_0/dev_pc_67/G 0
+C302 ring_pair_0/dev_pc_81/G tapP[6] 0.00544f
+C303 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_2/G 0.02068f
+C304 ring_pair_0/dev_pc_56/G ring_pair_0/dev_pc_61/G 0.06147f
+C305 ring_pair_0/dev_ns_34/S vinp 0.04272f
+C306 tapP[4] ring_pair_0/dev_pc_69/G 0.00544f
+C307 ring_pair_0/dev_pc_43/G ring_pair_0/dev_pc_34/G 0.00215f
+C308 tapN[5] ring_pair_0/dev_ns_18/S 0
+C309 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_28/G 0.00515f
+C310 ring_pair_0/dev_ps_35/S ring_pair_0/dev_pc_61/G 0.01321f
+C311 ring_pair_0/dev_ns_38/S ring_pair_0/dev_pc_28/G 0
+C312 ring_pair_0/dev_ps_45/G vinp 0.94252f
+C313 ring_pair_0/dev_pc_38/G vinp 0
+C314 ring_pair_0/dev_pc_11/G ring_pair_0/dev_pc_56/G 0.00507f
+C315 ring_pair_0/dev_pc_49/G ring_pair_0/dev_ps_32/S 0.0928f
+C316 tapP[8] tapP[7] 0.00602f
+C317 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_61/G 0.00204f
+C318 ring_pair_0/dev_pc_85/G tapP[8] 0.00145f
+C319 ring_pair_0/dev_pc_51/G ring_pair_0/dev_ps_32/S 0
+C320 ring_pair_0/dev_ns_45/S ring_pair_0/dev_ps_45/S 0.00667f
+C321 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_11/G 0.18139f
+C322 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_7/G 0.25006f
+C323 ring_pair_0/dev_ns_19/S VDPWR 0.00471f
+C324 ring_pair_0/dev_pc_63/G ring_pair_0/dev_ns_37/S 0.0239f
+C325 ring_pair_0/dev_pc_9/S ring_pair_0/dev_nc_9/D 0.04429f
+C326 ring_pair_0/dev_pc_4/G tapN[14] 0
+C327 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_62/G 0
+C328 ring_pair_0/dev_pc_43/G ring_pair_0/dev_ns_20/S 0
+C329 ring_pair_0/dev_pc_11/G tapN[13] 0.31544f
+C330 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_36/G 0.25793f
+C331 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_81/G 0.21559f
+C332 ring_pair_0/dev_pc_85/G ring_pair_0/dev_ns_44/S 0.04389f
+C333 ring_pair_0/dev_nc_9/D tapN[13] 0
+C334 ring_pair_0/dev_pc_36/G vinn 0.17958f
+C335 vinp ring_pair_0/dev_ns_12/S 0
+C336 ring_pair_0/dev_ns_33/S ring_pair_0/dev_pc_6/G 0
+C337 ring_pair_0/dev_pc_18/G tapN[3] 0.00553f
+C338 ring_pair_0/dev_pc_4/G ring_pair_0/dev_pc_55/G 0.00205f
+C339 ring_pair_0/dev_pc_71/G ring_pair_0/dev_pc_69/G 0.04076f
+C340 ring_pair_0/dev_ps_33/S VDPWR 0.2509f
+C341 ring_pair_0/dev_pc_40/G VDPWR 0.98253f
+C342 ring_pair_0/dev_ps_37/S ring_pair_0/dev_pc_63/G 0.02132f
+C343 ring_pair_0/dev_ps_21/S ring_pair_0/dev_pc_42/G 0
+C344 vinp ring_pair_0/dev_ns_43/S 0.04272f
+C345 vinp ring_pair_0/dev_pc_17/G 0
+C346 tapN[3] tapN[11] 0.009f
+C347 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_6/D 0.00835f
+C348 ring_pair_0/dev_ns_17/S ring_pair_0/dev_ps_17/S 0.00667f
+C349 vinn tapN[8] 0.10727f
+C350 ring_pair_0/dev_pc_63/G tapP[12] 0.07519f
+C351 ring_pair_0/dev_pc_73/G ring_pair_0/dev_ps_39/S 0.01321f
+C352 tapN[7] VDPWR 0.20378f
+C353 vinp tapN[6] 0
+C354 ring_pair_0/dev_pc_26/G ring_pair_0/dev_pc_69/G 0
+C355 ring_pair_0/dev_pc_4/G ring_pair_0/dev_ps_45/G 0
+C356 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_20/G 0.21809f
+C357 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_34/G 0
+C358 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_74/G 0.05565f
+C359 ring_pair_0/dev_ps_22/S VDPWR 0.2509f
+C360 tapN[9] vinp 0
+C361 ring_pair_0/dev_pc_86/G ring_pair_0/dev_pc_42/G 0
+C362 ring_pair_0/dev_pc_34/G tapN[10] 0.052f
+C363 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_42/G 0
+C364 tapP[6] VDPWR 0.50254f
+C365 ring_pair_0/dev_pc_24/G ring_pair_0/dev_ns_14/S 0.04306f
+C366 ring_pair_0/dev_ps_9/G vinp 0.08491f
+C367 ring_pair_0/dev_pc_75/G vinp 0.28436f
+C368 vinp tapN[12] 0
+C369 tapN[5] ring_pair_0/dev_pc_40/G 0.02468f
+C370 ring_pair_0/dev_pc_73/G ring_pair_0/dev_ns_40/S 0.04389f
+C371 vinp ring_pair_0/dev_ns_32/S 0.04272f
+C372 ring_pair_0/dev_ps_18/S VDPWR 0.2509f
+C373 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_83/G 0.03764f
+C374 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_74/G 0
+C375 ring_pair_0/dev_ns_21/S VDPWR 0.00471f
+C376 vinp ring_pair_0/dev_nc_6/D 0
+C377 tapP[7] VDPWR 0.52534f
+C378 ring_pair_0/dev_pc_44/G ring_pair_0/dev_pc_40/G 0
+C379 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_77/G 0
+C380 ring_pair_0/dev_pc_9/S tapN[1] 0.04632f
+C381 ring_pair_0/dev_pc_85/G VDPWR 0.98983f
+C382 ring_pair_0/dev_pc_29/G vinp 0
+C383 ring_pair_0/dev_ns_45/S ring_pair_0/dev_pc_42/G 0
+C384 vinp ring_pair_0/dev_pc_9/D 0
+C385 tapN[1] tapN[13] 0.009f
+C386 ring_pair_0/dev_pc_43/G vinp 0
+C387 vinp ring_pair_0/dev_pc_62/G 0.02045f
+C388 ring_pair_0/dev_pc_44/G tapN[7] 0.31544f
+C389 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_7/G 0.25793f
+C390 ring_pair_0/dev_pc_5/G vinp 0
+C391 ring_pair_0/dev_pc_9/S ring_pair_0/dev_ps_9/S 0.0205f
+C392 ring_pair_0/dev_pc_51/G ring_pair_0/dev_pc_8/G 0
+C393 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_7/G 0
+C394 ring_pair_0/dev_pc_68/G VDPWR 0.51004f
+C395 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_42/G 0.24449f
+C396 ring_pair_0/dev_pc_57/G ring_pair_0/dev_ns_35/S 0.02018f
+C397 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_32/G 0
+C398 ring_pair_0/dev_pc_41/G VDPWR 0.50085f
+C399 ring_pair_0/dev_pc_22/G ring_pair_0/dev_pc_69/G 0
+C400 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_8/G 0
+C401 ring_pair_0/dev_pc_86/G ring_pair_0/dev_ps_45/G 0.02055f
+C402 ring_pair_0/dev_pc_7/G ring_pair_0/dev_pc_14/G 0.04076f
+C403 ring_pair_0/dev_pc_4/G ring_pair_0/dev_ps_9/G 0.50184f
+C404 ring_pair_0/dev_pc_88/G ring_pair_0/dev_ps_45/G 0.07237f
+C405 ring_pair_0/dev_pc_38/G ring_pair_0/dev_pc_88/G 0
+C406 ring_pair_0/dev_ps_45/G tapP[10] 0.1217f
+C407 ring_pair_0/dev_ns_42/S ring_pair_0/dev_pc_81/G 0.00634f
+C408 ring_pair_0/dev_pc_55/G ring_pair_0/dev_pc_53/G 0.05047f
+C409 tapP[13] VDPWR 0.50254f
+C410 ring_pair_0/dev_pc_42/G tapN[8] 0.0769f
+C411 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_67/G 0.30161f
+C412 ring_pair_0/dev_ns_38/S ring_pair_0/dev_pc_67/G 0.04429f
+C413 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_83/G 0
+C414 ring_pair_0/dev_ns_31/S VDPWR 0.00471f
+C415 ring_pair_0/dev_pc_49/G VDPWR 0.99067f
+C416 ring_pair_0/dev_pc_35/G ring_pair_0/dev_pc_81/G 0
+C417 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_69/G 0.04011f
+C418 vinn ring_pair_0/dev_pc_7/G 0.17958f
+C419 ring_pair_0/dev_pc_73/G ring_pair_0/dev_ns_38/S 0.01384f
+C420 ring_pair_0/dev_pc_4/G ring_pair_0/dev_ns_32/S 0
+C421 ring_pair_0/dev_ns_9/S vinp 0
+C422 ring_pair_0/dev_pc_51/G VDPWR 0.67695f
+C423 ring_pair_0/dev_pc_68/G ring_pair_0/dev_pc_28/G 0
+C424 ring_pair_0/dev_pc_9/G VDPWR 0.98253f
+C425 tapN[11] ring_pair_0/dev_ps_16/S 0
+C426 tapP[13] ring_pair_0/dev_pc_61/G 0.05505f
+C427 ring_pair_0/dev_ps_34/S VDPWR 0.2509f
+C428 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_32/G 0.05175f
+C429 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_53/G 0.02055f
+C430 ring_pair_0/dev_ps_12/S ring_pair_0/dev_ns_12/S 0.00667f
+C431 ring_pair_0/dev_pc_9/G ring_pair_0/dev_ns_13/S 0.04389f
+C432 ring_pair_0/dev_pc_7/G ring_pair_0/dev_pc_59/G 0
+C433 tapN[3] vinn 0.10797f
+C434 ring_pair_0/dev_pc_88/G ring_pair_0/dev_ns_43/S 0
+C435 ring_pair_0/dev_pc_32/G vinn 0.02045f
+C436 ring_pair_0/dev_pc_24/G vinp 0.00135f
+C437 ring_pair_0/dev_pc_51/G ring_pair_0/dev_pc_61/G 0
+C438 ring_pair_0/dev_pc_89/G ring_pair_0/dev_pc_42/G 0
+C439 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_21/S 0.07511f
+C440 ring_pair_0/dev_pc_4/G ring_pair_0/dev_pc_5/G 0.18202f
+C441 ring_pair_0/dev_ns_22/S vinn 0.03654f
+C442 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_61/G 0.00515f
+C443 ring_pair_0/dev_pc_57/G tapP[14] 0
+C444 ring_pair_0/dev_pc_81/G ring_pair_0/dev_pc_80/G 0.05476f
+C445 ring_pair_0/dev_pc_18/G VDPWR 0.66422f
+C446 vinp tapN[10] 0
+C447 ring_pair_0/dev_pc_38/G ring_pair_0/dev_pc_36/G 0.03519f
+C448 ring_pair_0/dev_ps_34/S ring_pair_0/dev_pc_61/G 0.02149f
+C449 tapP[9] ring_pair_0/dev_pc_87/G 0
+C450 ring_pair_0/dev_pc_11/G ring_pair_0/dev_pc_9/G 0.06147f
+C451 ring_pair_0/dev_pc_18/G ring_pair_0/dev_ns_13/S 0.01005f
+C452 ring_pair_0/dev_pc_56/G tapN[13] 0.00237f
+C453 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_81/G 0.43792f
+C454 ring_pair_0/dev_ps_44/S ring_pair_0/dev_pc_87/G 0
+C455 ring_pair_0/dev_pc_23/G VDPWR 0.50088f
+C456 ring_pair_0/dev_ns_33/S ring_pair_0/dev_pc_55/G 0.00123f
+C457 ring_pair_0/dev_nc_9/D ring_pair_0/dev_pc_9/G 0.01384f
+C458 ring_pair_0/dev_pc_6/G tapN[0] 0.0548f
+C459 ring_pair_0/dev_pc_7/G tapN[2] 0.00523f
+C460 tapN[11] VDPWR 0.24198f
+C461 ring_pair_0/dev_pc_9/S tapN[13] 0
+C462 tapP[2] tapP[12] 0.00602f
+C463 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_61/G 0
+C464 ring_pair_0/dev_pc_86/G ring_pair_0/dev_ps_9/G 0.00108f
+C465 tapN[0] ring_pair_0/dev_pc_47/G 0.00237f
+C466 ring_pair_0/dev_pc_88/G ring_pair_0/dev_ps_9/G 0
+C467 ring_pair_0/dev_ps_9/G tapP[10] 0
+C468 vinp ring_pair_0/dev_ns_41/S 0.04272f
+C469 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_11/G 0
+C470 ring_pair_0/dev_pc_4/G ring_pair_0/dev_ns_9/S 0.04389f
+C471 ring_pair_0/dev_pc_22/G tapP[12] 0
+C472 ring_pair_0/dev_pc_43/G ring_pair_0/dev_ps_21/S 0.02243f
+C473 ring_pair_0/dev_ps_13/S ring_pair_0/dev_pc_9/G 0.0928f
+C474 ring_pair_0/dev_pc_65/G ring_pair_0/dev_pc_18/G 0
+C475 ring_pair_0/dev_pc_75/G tapP[10] 0.07519f
+C476 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_12/S 0.07511f
+C477 ring_pair_0/dev_ns_42/S VDPWR 0.00471f
+C478 ring_pair_0/dev_ns_35/S vinp 0.04272f
+C479 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_28/G 0
+C480 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_69/G 0.00162f
+C481 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_37/S 0.07497f
+C482 ring_pair_0/dev_pc_36/G ring_pair_0/dev_ns_43/S 0
+C483 ring_pair_0/dev_ps_40/S ring_pair_0/dev_pc_79/G 0.0205f
+C484 ring_pair_0/dev_pc_35/G VDPWR 0.50088f
+C485 ring_pair_0/dev_pc_75/G ring_pair_0/dev_pc_69/G 0.25006f
+C486 tapN[0] vinn 0.10727f
+C487 ring_pair_0/dev_pc_23/G ring_pair_0/dev_pc_28/G 0.06147f
+C488 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_81/G 0
+C489 ring_pair_0/dev_ps_45/G tapP[12] 0.1217f
+C490 ring_pair_0/dev_pc_18/G ring_pair_0/dev_ps_13/S 0
+C491 ring_pair_0/dev_pc_36/G tapN[6] 0.00523f
+C492 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_89/G 0
+C493 tapN[11] ring_pair_0/dev_pc_28/G 0.05186f
+C494 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_53/G 0.00108f
+C495 ring_pair_0/dev_ps_42/S tapP[9] 0
+C496 ring_pair_0/dev_pc_86/G ring_pair_0/dev_pc_43/G 0
+C497 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_43/G 0.00526f
+C498 ring_pair_0/dev_ps_15/S ring_pair_0/dev_pc_22/G 0.08728f
+C499 tapN[9] ring_pair_0/dev_pc_36/G 0.0765f
+C500 tapN[8] tapN[6] 0.009f
+C501 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_8/G 0.05175f
+C502 tapP[11] ring_pair_0/dev_ps_38/S 0
+C503 ring_pair_0/dev_pc_79/G ring_pair_0/dev_ps_41/S 0.00835f
+C504 ring_pair_0/dev_pc_36/G ring_pair_0/dev_ps_9/G 0.04057f
+C505 ring_pair_0/dev_ps_19/S VDPWR 0.2509f
+C506 ring_pair_0/dev_pc_62/G ring_pair_0/dev_pc_69/G 0
+C507 ring_pair_0/dev_pc_55/G tapP[1] 0.04787f
+C508 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_74/G 0.02055f
+C509 ring_pair_0/dev_pc_80/G VDPWR 0.51004f
+C510 tapN[14] ring_pair_0/dev_pc_7/G 0
+C511 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_75/G 0.00206f
+C512 ring_pair_0/dev_ps_18/S ring_pair_0/dev_ns_18/S 0.00667f
+C513 ring_pair_0/dev_pc_6/G ring_pair_0/dev_ps_8/S 0.07959f
+C514 ring_pair_0/dev_pc_85/G tapP[5] 0.02468f
+C515 ring_pair_0/dev_ns_22/S ring_pair_0/dev_pc_42/G 0.0239f
+C516 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_77/G 0.05047f
+C517 ring_pair_0/dev_pc_79/G VDPWR 0.83503f
+C518 ring_pair_0/dev_pc_30/G ring_pair_0/dev_ps_16/S 0.07959f
+C519 tapP[14] vinp 0.02882f
+C520 ring_pair_0/dev_ps_9/G tapN[8] 0.02828f
+C521 ring_pair_0/dev_ps_40/S tapP[4] 0
+C522 tapP[11] VDPWR 0.50254f
+C523 ring_pair_0/dev_pc_55/G ring_pair_0/dev_pc_7/G 0
+C524 ring_pair_0/dev_ns_19/S ring_pair_0/dev_pc_40/G 0.01384f
+C525 ring_pair_0/dev_ns_45/S ring_pair_0/dev_pc_43/G 0
+C526 ring_pair_0/dev_pc_9/G tapN[1] 0.02468f
+C527 ring_pair_0/dev_pc_22/G ring_pair_0/dev_pc_7/G 0
+C528 ring_pair_0/dev_pc_6/G VDPWR 0.66525f
+C529 ring_pair_0/dev_pc_29/G ring_pair_0/dev_pc_36/G 0
+C530 vinn ring_pair_0/dev_pc_8/G 0.01978f
+C531 ring_pair_0/dev_ps_45/G tapP[1] 0.1217f
+C532 ring_pair_0/dev_pc_88/G ring_pair_0/dev_ps_43/S 0
+C533 tapP[3] tapP[11] 0.00602f
+C534 ring_pair_0/dev_pc_63/G VDPWR 0.67592f
+C535 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_43/G 0.19341f
+C536 ring_pair_0/dev_ns_39/S VDPWR 0.00471f
+C537 ring_pair_0/dev_pc_47/G VDPWR 0.51004f
+C538 ring_pair_0/dev_pc_55/G ring_pair_0/dev_ps_32/S 0.0205f
+C539 ring_pair_0/dev_pc_14/G VDPWR 0.50088f
+C540 ring_pair_0/dev_pc_68/G ring_pair_0/dev_pc_67/G 0.18139f
+C541 tapN[3] ring_pair_0/dev_pc_22/G 0.04632f
+C542 ring_pair_0/dev_ps_9/G tapP[12] 0
+C543 tapP[3] ring_pair_0/dev_pc_63/G 0.00574f
+C544 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_68/G 0.06147f
+C545 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_77/G 0
+C546 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_28/G 0.00205f
+C547 ring_pair_0/dev_pc_30/G VDPWR 0.66422f
+C548 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_11/G 0
+C549 tapP[11] ring_pair_0/dev_pc_28/G 0
+C550 tapN[11] ring_pair_0/dev_ns_16/S 0
+C551 ring_pair_0/dev_pc_43/G tapN[8] 0.05201f
+C552 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_61/G 0.18904f
+C553 tapP[8] ring_pair_0/dev_pc_42/G 0
+C554 ring_pair_0/dev_ps_45/S VDPWR 0.25598f
+C555 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_69/G 0.00525f
+C556 vinn VDPWR 0.12526f
+C557 ring_pair_0/dev_pc_65/G ring_pair_0/dev_pc_63/G 0.05175f
+C558 ring_pair_0/dev_pc_61/G ring_pair_0/dev_pc_14/G 0
+C559 tapP[4] VDPWR 0.50254f
+C560 vinn ring_pair_0/dev_ns_13/S 0.04272f
+C561 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_32/S 0.07497f
+C562 ring_pair_0/dev_ns_12/S ring_pair_0/dev_pc_7/G 0.02018f
+C563 ring_pair_0/dev_pc_42/G ring_pair_0/dev_pc_81/G 0.00206f
+C564 ring_pair_0/dev_pc_40/G tapP[6] 0
+C565 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_74/G 0.00108f
+C566 ring_pair_0/dev_pc_59/G VDPWR 0.51004f
+C567 ring_pair_0/dev_pc_56/G tapP[13] 0.31689f
+C568 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_67/G 0.00205f
+C569 ring_pair_0/dev_pc_75/G ring_pair_0/dev_pc_74/G 0.05982f
+C570 ring_pair_0/dev_ps_15/S ring_pair_0/dev_ps_9/G 0.07511f
+C571 tapP[10] ring_pair_0/dev_ns_41/S 0
+C572 tapN[0] tapN[14] 0.009f
+C573 tapP[0] VDPWR 0.50307f
+C574 ring_pair_0/dev_pc_62/G tapP[12] 0.31689f
+C575 ring_pair_0/dev_pc_7/G ring_pair_0/dev_pc_17/G 0
+C576 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_6/D 0.02132f
+C577 ring_pair_0/dev_pc_11/G vinn 0.02115f
+C578 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_28/G 0.18904f
+C579 ring_pair_0/dev_pc_56/G ring_pair_0/dev_pc_51/G 0
+C580 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_49/G 0
+C581 ring_pair_0/dev_nc_9/D vinn 0.04272f
+C582 ring_pair_0/dev_pc_83/G ring_pair_0/dev_pc_81/G 0.03519f
+C583 vinn ring_pair_0/dev_pc_28/G 0.0364f
+C584 ring_pair_0/dev_pc_56/G ring_pair_0/dev_pc_9/G 0
+C585 ring_pair_0/dev_pc_71/G VDPWR 0.51004f
+C586 ring_pair_0/dev_pc_61/G ring_pair_0/dev_pc_59/G 0.06146f
+C587 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_51/G 0
+C588 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_67/G 0
+C589 ring_pair_0/dev_ns_21/S ring_pair_0/dev_pc_40/G 0.04389f
+C590 tapP[4] ring_pair_0/dev_pc_28/G 0
+C591 ring_pair_0/dev_ps_9/G tapP[1] 0
+C592 tapN[5] ring_pair_0/dev_pc_30/G 0.00553f
+C593 ring_pair_0/dev_ps_39/S tapP[11] 0
+C594 ring_pair_0/dev_ps_20/S ring_pair_0/dev_pc_42/G 0.07959f
+C595 ring_pair_0/dev_pc_29/G ring_pair_0/dev_pc_74/G 0.00507f
+C596 ring_pair_0/dev_ns_15/S tapN[11] 0
+C597 ring_pair_0/dev_pc_36/G tapN[10] 0
+C598 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_40/G 0.00515f
+C599 tapN[2] VDPWR 0.24198f
+C600 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_9/G 0.30161f
+C601 tapP[9] vinp 0.02952f
+C602 ring_pair_0/dev_pc_24/G ring_pair_0/dev_ns_37/S 0
+C603 tapN[5] vinn 0.10797f
+C604 ring_pair_0/dev_pc_23/G ring_pair_0/dev_pc_67/G 0.00286f
+C605 ring_pair_0/dev_ns_13/S tapN[2] 0
+C606 ring_pair_0/dev_pc_9/G tapN[13] 0.05186f
+C607 tapP[8] ring_pair_0/dev_ps_45/G 0.1217f
+C608 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_23/G 0
+C609 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_7/G 0.04057f
+C610 ring_pair_0/dev_pc_6/G ring_pair_0/dev_ns_8/S 0.04306f
+C611 ring_pair_0/dev_pc_26/G VDPWR 0.50088f
+C612 ring_pair_0/dev_ps_39/S ring_pair_0/dev_ns_39/S 0.00667f
+C613 ring_pair_0/dev_pc_44/G vinn 0
+C614 ring_pair_0/dev_pc_41/G ring_pair_0/dev_pc_40/G 0.18202f
+C615 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_18/G 0
+C616 tapN[12] ring_pair_0/dev_pc_7/G 0
+C617 ring_pair_0/dev_pc_36/G ring_pair_0/dev_ns_41/S 0
+C618 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_81/G 0.04011f
+C619 ring_pair_0/dev_pc_38/G ring_pair_0/dev_pc_81/G 0
+C620 ring_pair_0/dev_pc_71/G ring_pair_0/dev_pc_28/G 0
+C621 tapN[3] ring_pair_0/dev_ps_9/G 0.02828f
+C622 ring_pair_0/dev_pc_18/G tapN[13] 0
+C623 vinp ring_pair_0/dev_pc_87/G 0.21119f
+C624 ring_pair_0/dev_pc_79/G ring_pair_0/dev_ns_40/S 0.01385f
+C625 ring_pair_0/dev_pc_32/G ring_pair_0/dev_ps_9/G 0.02125f
+C626 ring_pair_0/dev_pc_85/G tapP[6] 0.04916f
+C627 ring_pair_0/dev_pc_7/G ring_pair_0/dev_nc_6/D 0.04306f
+C628 ring_pair_0/dev_pc_6/G tapN[1] 0.00553f
+C629 ring_pair_0/dev_pc_32/G ring_pair_0/dev_pc_75/G 0
+C630 tapN[3] tapN[12] 0.009f
+C631 ring_pair_0/dev_pc_7/G ring_pair_0/dev_pc_9/D 0.00123f
+C632 ring_pair_0/dev_ps_14/S VDPWR 0.2509f
+C633 ring_pair_0/dev_ps_33/S ring_pair_0/dev_pc_51/G 0.02132f
+C634 tapP[4] ring_pair_0/dev_ps_39/S 0
+C635 ring_pair_0/dev_pc_42/G VDPWR 0.67609f
+C636 vinn ring_pair_0/dev_ns_8/S 0.04272f
+C637 ring_pair_0/dev_pc_55/G ring_pair_0/dev_pc_8/G 0
+C638 ring_pair_0/dev_ps_13/S tapN[2] 0
+C639 ring_pair_0/dev_pc_30/G ring_pair_0/dev_ps_17/S 0
+C640 ring_pair_0/dev_pc_5/G ring_pair_0/dev_pc_7/G 0
+C641 ring_pair_0/dev_pc_6/G ring_pair_0/dev_ps_9/S 0
+C642 ring_pair_0/dev_pc_26/G ring_pair_0/dev_pc_28/G 0.06146f
+C643 ring_pair_0/dev_ns_32/S ring_pair_0/dev_ps_32/S 0.00667f
+C644 ring_pair_0/dev_ps_40/S ring_pair_0/dev_ps_45/G 0.07497f
+C645 ring_pair_0/dev_pc_30/G ring_pair_0/dev_ns_16/S 0.04306f
+C646 ring_pair_0/dev_ns_43/S ring_pair_0/dev_pc_81/G 0.02018f
+C647 tapN[14] VDPWR 0.24198f
+C648 vinn ring_pair_0/dev_ns_16/S 0.04272f
+C649 VDPWR ring_pair_0/dev_pc_50/G 0.51001f
+C650 ring_pair_0/dev_pc_83/G VDPWR 0.51004f
+C651 ring_pair_0/dev_ps_15/S ring_pair_0/dev_pc_24/G 0.00123f
+C652 ring_pair_0/dev_pc_79/G tapP[5] 0.04787f
+C653 tapN[1] vinn 0.10797f
+C654 tapP[2] VDPWR 0.50254f
+C655 tapN[10] ring_pair_0/dev_pc_74/G 0.00237f
+C656 ring_pair_0/dev_ns_22/S ring_pair_0/dev_pc_43/G 0.04429f
+C657 ring_pair_0/dev_pc_55/G VDPWR 0.83503f
+C658 ring_pair_0/dev_ps_36/S ring_pair_0/dev_ns_36/S 0.00667f
+C659 tapP[8] ring_pair_0/dev_ps_9/G 0
+C660 tapP[4] ring_pair_0/dev_ns_40/S 0
+C661 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_38/S 0.07497f
+C662 ring_pair_0/dev_pc_22/G VDPWR 0.82669f
+C663 tapP[11] ring_pair_0/dev_pc_67/G 0.00145f
+C664 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_41/G 0.00286f
+C665 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_41/S 0.07497f
+C666 tapN[0] ring_pair_0/dev_ps_9/G 0.02772f
+C667 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_79/G 0.29336f
+C668 ring_pair_0/dev_ns_13/S ring_pair_0/dev_pc_22/G 0.01385f
+C669 vinp ring_pair_0/dev_pc_20/G 0
+C670 ring_pair_0/dev_pc_73/G tapP[11] 0.05505f
+C671 tapP[11] ring_pair_0/dev_ns_38/S 0
+C672 ring_pair_0/dev_pc_61/G tapP[2] 0.05674f
+C673 tapN[4] VDPWR 0.24198f
+C674 ring_pair_0/dev_ps_31/S VDPWR 0.2509f
+C675 vinp ring_pair_0/dev_pc_34/G 0.0014f
+C676 ring_pair_0/dev_ns_34/S VDPWR 0.00471f
+C677 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_81/G 0.00162f
+C678 tapP[3] ring_pair_0/dev_pc_22/G 0
+C679 ring_pair_0/dev_pc_55/G ring_pair_0/dev_pc_61/G 0.30161f
+C680 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_67/G 0.31345f
+C681 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_77/G 0.02055f
+C682 ring_pair_0/dev_ps_45/G VDPWR 19.25793f
+C683 ring_pair_0/dev_pc_38/G VDPWR 0.50088f
+C684 ring_pair_0/dev_pc_75/G ring_pair_0/dev_pc_81/G 0.25793f
+C685 ring_pair_0/dev_pc_11/G ring_pair_0/dev_pc_55/G 0.00286f
+C686 ring_pair_0/dev_pc_61/G ring_pair_0/dev_pc_22/G 0
+C687 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_63/G 0
+C688 ring_pair_0/dev_ns_17/S ring_pair_0/dev_pc_30/G 0.01005f
+C689 ring_pair_0/dev_pc_40/G ring_pair_0/dev_ns_42/S 0
+C690 ring_pair_0/dev_pc_44/G ring_pair_0/dev_pc_42/G 0.06286f
+C691 vinp ring_pair_0/dev_ns_14/S 0
+C692 ring_pair_0/dev_pc_73/G ring_pair_0/dev_ns_39/S 0
+C693 ring_pair_0/dev_pc_57/G vinp 0.17958f
+C694 ring_pair_0/dev_ns_17/S vinn 0.04272f
+C695 ring_pair_0/dev_pc_30/G ring_pair_0/dev_ns_18/S 0.0239f
+C696 ring_pair_0/dev_pc_65/G ring_pair_0/dev_pc_22/G 0
+C697 tapP[8] ring_pair_0/dev_pc_43/G 0
+C698 ring_pair_0/dev_ns_20/S vinp 0
+C699 ring_pair_0/dev_ps_45/G tapP[3] 0.1217f
+C700 ring_pair_0/dev_ns_15/S vinn 0.04272f
+C701 ring_pair_0/dev_ns_34/S ring_pair_0/dev_pc_61/G 0.01384f
+C702 ring_pair_0/dev_pc_56/G ring_pair_0/dev_pc_63/G 0
+C703 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_6/G 0.31345f
+C704 ring_pair_0/dev_pc_35/G ring_pair_0/dev_pc_40/G 0.06147f
+C705 ring_pair_0/dev_ns_18/S vinn 0.04272f
+C706 ring_pair_0/dev_pc_63/G ring_pair_0/dev_ps_35/S 0.07959f
+C707 ring_pair_0/dev_pc_22/G ring_pair_0/dev_pc_28/G 0.30161f
+C708 tapN[3] ring_pair_0/dev_pc_24/G 0.04664f
+C709 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_61/G 0.27526f
+C710 tapP[9] ring_pair_0/dev_pc_88/G 0
+C711 vinp ring_pair_0/dev_pc_2/G 0
+C712 ring_pair_0/dev_ns_19/S ring_pair_0/dev_ps_19/S 0.00667f
+C713 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_30/G 0
+C714 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_20/S 0.07511f
+C715 ring_pair_0/dev_ns_12/S VDPWR 0.00471f
+C716 ring_pair_0/dev_pc_6/G tapN[13] 0
+C717 tapN[4] ring_pair_0/dev_pc_28/G 0.05375f
+C718 ring_pair_0/dev_pc_88/G ring_pair_0/dev_ps_44/S 0.02243f
+C719 ring_pair_0/dev_pc_43/G ring_pair_0/dev_ns_44/S 0
+C720 ring_pair_0/dev_pc_43/G ring_pair_0/dev_pc_81/G 0
+C721 ring_pair_0/dev_pc_65/G ring_pair_0/dev_ps_45/G 0.02055f
+C722 ring_pair_0/dev_ps_40/S ring_pair_0/dev_pc_75/G 0
+C723 ring_pair_0/dev_ps_13/S ring_pair_0/dev_pc_22/G 0.0205f
+C724 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_14/G 0
+C725 ring_pair_0/dev_pc_73/G tapP[4] 0.05674f
+C726 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_16/S 0.07511f
+C727 ring_pair_0/dev_ns_43/S VDPWR 0.00471f
+C728 ring_pair_0/dev_pc_59/G ring_pair_0/dev_pc_67/G 0
+C729 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_8/G 0.02045f
+C730 ring_pair_0/dev_pc_17/G VDPWR 0.50085f
+C731 tapP[13] ring_pair_0/dev_pc_51/G 0
+C732 ring_pair_0/dev_pc_49/G ring_pair_0/dev_ns_31/S 0.01662f
+C733 ring_pair_0/dev_ns_35/S ring_pair_0/dev_pc_7/G 0
+C734 ring_pair_0/dev_ps_19/S ring_pair_0/dev_pc_40/G 0.02149f
+C735 ring_pair_0/dev_pc_9/G tapP[13] 0
+C736 ring_pair_0/dev_pc_40/G ring_pair_0/dev_pc_80/G 0
+C737 tapN[6] VDPWR 0.24198f
+C738 ring_pair_0/dev_pc_49/G ring_pair_0/dev_pc_51/G 0.33251f
+C739 ring_pair_0/dev_pc_51/G ring_pair_0/dev_ns_31/S 0.04306f
+C740 ring_pair_0/dev_pc_9/S vinn 0.03743f
+C741 ring_pair_0/dev_pc_86/G ring_pair_0/dev_pc_87/G 0.05982f
+C742 ring_pair_0/dev_ps_34/S tapP[13] 0
+C743 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_87/G 0.61835f
+C744 ring_pair_0/dev_ps_8/S ring_pair_0/dev_ps_9/G 0.07511f
+C745 ring_pair_0/dev_pc_43/G ring_pair_0/dev_ps_20/S 0
+C746 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_40/G 0
+C747 ring_pair_0/dev_pc_71/G ring_pair_0/dev_pc_67/G 0
+C748 vinn tapN[13] 0.10797f
+C749 ring_pair_0/dev_pc_75/G ring_pair_0/dev_ps_41/S 0.02132f
+C750 ring_pair_0/dev_pc_61/G ring_pair_0/dev_pc_17/G 0.00286f
+C751 ring_pair_0/dev_pc_23/G ring_pair_0/dev_pc_68/G 0.00507f
+C752 tapN[9] VDPWR 0.24198f
+C753 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_71/G 0.06146f
+C754 tapN[11] ring_pair_0/dev_pc_68/G 0.00237f
+C755 ring_pair_0/dev_pc_85/G ring_pair_0/dev_ns_42/S 0.01384f
+C756 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_77/G 0.00108f
+C757 ring_pair_0/dev_ps_9/G VDPWR 14.58493f
+C758 tapP[9] ring_pair_0/dev_pc_36/G 0
+C759 ring_pair_0/dev_ps_43/S ring_pair_0/dev_pc_81/G 0.02172f
+C760 tapN[14] tapN[1] 0.009f
+C761 ring_pair_0/dev_pc_4/G ring_pair_0/dev_pc_2/G 0.06349f
+C762 ring_pair_0/dev_pc_75/G ring_pair_0/dev_pc_77/G 0.05175f
+C763 ring_pair_0/dev_pc_75/G VDPWR 0.67592f
+C764 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_35/G 0
+C765 ring_pair_0/dev_ns_19/S vinn 0.04272f
+C766 tapN[12] VDPWR 0.24198f
+C767 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_39/S 0.07497f
+C768 tapP[14] tapP[1] 0.00602f
+C769 tapP[3] ring_pair_0/dev_ps_9/G 0
+C770 ring_pair_0/dev_ns_32/S VDPWR 0.00471f
+C771 ring_pair_0/dev_ns_45/S ring_pair_0/dev_pc_87/G 0.0239f
+C772 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_9/G 0.18904f
+C773 ring_pair_0/dev_ns_13/S tapN[12] 0
+C774 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_26/G 0
+C775 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_61/G 0.00146f
+C776 ring_pair_0/dev_nc_6/D VDPWR 0.00471f
+C777 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_40/G 0
+C778 ring_pair_0/dev_pc_29/G VDPWR 0.50085f
+C779 ring_pair_0/dev_pc_11/G ring_pair_0/dev_ps_9/G 0.02068f
+C780 ring_pair_0/dev_pc_9/D VDPWR 0.2509f
+C781 vinp ring_pair_0/dev_ns_36/S 0.04272f
+C782 tapN[4] ring_pair_0/dev_ns_16/S 0
+C783 ring_pair_0/dev_pc_65/G ring_pair_0/dev_ps_9/G 0.00108f
+C784 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_87/G 0
+C785 vinn ring_pair_0/dev_pc_40/G 0.0364f
+C786 tapN[2] tapN[13] 0.009f
+C787 ring_pair_0/dev_pc_43/G VDPWR 0.76651f
+C788 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_28/G 0.27571f
+C789 ring_pair_0/dev_pc_62/G VDPWR 0.51001f
+C790 ring_pair_0/dev_pc_5/G VDPWR 0.50085f
+C791 tapN[5] tapN[9] 0.009f
+C792 ring_pair_0/dev_pc_75/G ring_pair_0/dev_pc_28/G 0
+C793 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_80/G 0.06147f
+C794 vinn tapN[7] 0.0066f
+C795 ring_pair_0/dev_pc_34/G tapP[10] 0
+C796 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_23/G 0
+C797 tapN[5] ring_pair_0/dev_ps_9/G 0.02828f
+C798 ring_pair_0/dev_ps_13/S ring_pair_0/dev_ps_9/G 0.07511f
+C799 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_79/G 0.30161f
+C800 ring_pair_0/dev_pc_81/G ring_pair_0/dev_ns_41/S 0.04306f
+C801 tapP[14] ring_pair_0/dev_ps_32/S 0
+C802 ring_pair_0/dev_pc_18/G tapN[11] 0
+C803 ring_pair_0/dev_pc_20/G ring_pair_0/dev_pc_69/G 0.00292f
+C804 ring_pair_0/dev_pc_24/G ring_pair_0/dev_ps_16/S 0.02172f
+C805 ring_pair_0/dev_pc_62/G ring_pair_0/dev_pc_61/G 0.18202f
+C806 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_6/D 0.07511f
+C807 ring_pair_0/dev_nc_9/D ring_pair_0/dev_pc_9/D 0.00667f
+C808 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_44/G 0
+C809 ring_pair_0/dev_pc_29/G ring_pair_0/dev_pc_28/G 0.18202f
+C810 tapN[11] ring_pair_0/dev_pc_23/G 0.31544f
+C811 tapP[2] ring_pair_0/dev_pc_67/G 0.02468f
+C812 ring_pair_0/dev_pc_68/G tapP[11] 0.31689f
+C813 ring_pair_0/dev_ns_15/S ring_pair_0/dev_pc_22/G 0.04429f
+C814 ring_pair_0/dev_ns_9/S VDPWR 0.00471f
+C815 ring_pair_0/dev_ps_18/S ring_pair_0/dev_pc_30/G 0.02132f
+C816 ring_pair_0/dev_ps_43/S VDPWR 0.2509f
+C817 ring_pair_0/dev_pc_22/G ring_pair_0/dev_pc_67/G 0.0052f
+C818 ring_pair_0/dev_pc_87/G ring_pair_0/dev_pc_89/G 0.06286f
+C819 ring_pair_0/dev_nc_6/D ring_pair_0/dev_pc_6/D 0.00667f
+C820 ring_pair_0/dev_pc_4/G vinp 0.00145f
+C821 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_68/G 0
+C822 ring_pair_0/dev_ps_45/G tapP[5] 0.1217f
+C823 ring_pair_0/dev_pc_9/S tapN[14] 0.052f
+C824 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_22/G 0.00204f
+C825 tapP[7] ring_pair_0/dev_ps_45/S 0
+C826 ring_pair_0/dev_pc_22/G ring_pair_0/dev_ns_38/S 0
+C827 ring_pair_0/dev_ps_39/S ring_pair_0/dev_pc_75/G 0.07959f
+C828 ring_pair_0/dev_ns_21/S vinn 0.04272f
+C829 ring_pair_0/dev_ps_35/S tapP[2] 0
+C830 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_50/G 0
+C831 ring_pair_0/dev_pc_24/G VDPWR 0.67435f
+C832 ring_pair_0/dev_pc_56/G ring_pair_0/dev_pc_55/G 0.18139f
+C833 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_34/G 0.43792f
+C834 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_53/G 0.21809f
+C835 ring_pair_0/dev_pc_43/G ring_pair_0/dev_pc_44/G 0.18179f
+C836 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_55/G 0.0052f
+C837 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_67/G 0.17629f
+C838 ring_pair_0/dev_pc_6/G ring_pair_0/dev_ns_31/S 0
+C839 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_49/G 0.00204f
+C840 tapP[13] ring_pair_0/dev_pc_63/G 0
+C841 tapN[10] VDPWR 0.24198f
+C842 ring_pair_0/dev_ps_17/S ring_pair_0/dev_ps_9/G 0.07511f
+C843 tapP[3] ring_pair_0/dev_pc_24/G 0
+C844 ring_pair_0/dev_pc_73/G ring_pair_0/dev_ps_45/G 0.27526f
+C845 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_51/G 0.00523f
+C846 ring_pair_0/dev_ns_41/S ring_pair_0/dev_ps_41/S 0.00667f
+C847 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_9/G 0
+C848 ring_pair_0/dev_ps_9/G tapN[1] 0.02828f
+C849 ring_pair_0/dev_pc_49/G ring_pair_0/dev_pc_47/G 0.06349f
+C850 ring_pair_0/dev_pc_36/G ring_pair_0/dev_ns_20/S 0.02018f
+C851 ring_pair_0/dev_pc_41/G vinn 0.02045f
+C852 ring_pair_0/dev_pc_56/G ring_pair_0/dev_ps_45/G 0.01999f
+C853 ring_pair_0/dev_pc_9/S ring_pair_0/dev_ns_34/S 0
+C854 ring_pair_0/dev_pc_40/G ring_pair_0/dev_pc_42/G 0.12999f
+C855 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_63/G 0
+C856 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_35/S 0.07497f
+C857 ring_pair_0/dev_pc_51/G ring_pair_0/dev_pc_47/G 0.24223f
+C858 ring_pair_0/dev_pc_65/G ring_pair_0/dev_pc_24/G 0
+C859 ring_pair_0/dev_ps_21/S vinp 0
+C860 ring_pair_0/dev_ps_36/S tapP[12] 0
+C861 ring_pair_0/dev_pc_75/G ring_pair_0/dev_ns_40/S 0.01005f
+C862 ring_pair_0/dev_ns_41/S VDPWR 0.00471f
+C863 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_28/G 0.30727f
+C864 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_14/G 0.06146f
+C865 ring_pair_0/dev_ps_9/S ring_pair_0/dev_ps_9/G 0.07511f
+C866 ring_pair_0/dev_pc_42/G tapN[7] 0.00572f
+C867 ring_pair_0/dev_ns_35/S VDPWR 0.00471f
+C868 tapN[1] ring_pair_0/dev_nc_6/D 0
+C869 ring_pair_0/dev_pc_28/G tapN[10] 0
+C870 ring_pair_0/dev_pc_17/G ring_pair_0/dev_pc_67/G 0
+C871 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_63/G 0.00523f
+C872 ring_pair_0/dev_pc_83/G ring_pair_0/dev_pc_40/G 0
+C873 ring_pair_0/dev_ns_33/S ring_pair_0/dev_pc_57/G 0.04306f
+C874 ring_pair_0/dev_pc_9/G vinn 0.0364f
+C875 ring_pair_0/dev_ps_33/S ring_pair_0/dev_pc_55/G 0.00835f
+C876 ring_pair_0/dev_pc_86/G vinp 0.02045f
+C877 ring_pair_0/dev_pc_42/G ring_pair_0/dev_ps_22/S 0.02132f
+C878 tapN[5] tapN[10] 0.009f
+C879 ring_pair_0/dev_pc_88/G vinp 0.02356f
+C880 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_14/G 0.23466f
+C881 ring_pair_0/dev_pc_42/G tapP[6] 0
+C882 ring_pair_0/dev_ns_35/S ring_pair_0/dev_pc_61/G 0
+C883 vinp tapP[10] 0.02882f
+C884 ring_pair_0/dev_ps_9/G tapP[5] 0
+C885 ring_pair_0/dev_pc_57/G tapP[12] 0
+C886 ring_pair_0/dev_pc_79/G ring_pair_0/dev_ns_42/S 0.04429f
+C887 vinp ring_pair_0/dev_ps_12/S 0
+C888 tapP[0] ring_pair_0/dev_ns_31/S 0
+C889 ring_pair_0/dev_pc_35/G ring_pair_0/dev_pc_80/G 0.00507f
+C890 tapP[0] ring_pair_0/dev_pc_49/G 0.05707f
+C891 ring_pair_0/dev_pc_75/G tapP[5] 0.00574f
+C892 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_59/G 0
+C893 vinp ring_pair_0/dev_pc_69/G 0.17958f
+C894 ring_pair_0/dev_pc_34/G ring_pair_0/dev_pc_74/G 0
+C895 tapP[0] ring_pair_0/dev_pc_51/G 0.0537f
+C896 ring_pair_0/dev_pc_18/G vinn 0.28436f
+C897 ring_pair_0/dev_pc_35/G ring_pair_0/dev_pc_79/G 0.00286f
+C898 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_23/G 0
+C899 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_67/G 0.00156f
+C900 ring_pair_0/dev_ps_33/S ring_pair_0/dev_ps_45/G 0.07497f
+C901 ring_pair_0/dev_pc_75/G ring_pair_0/dev_pc_67/G 0
+C902 ring_pair_0/dev_pc_30/G tapN[11] 0
+C903 ring_pair_0/dev_pc_73/G ring_pair_0/dev_ps_9/G 0.00146f
+C904 ring_pair_0/dev_pc_83/G tapP[6] 0.31689f
+C905 ring_pair_0/dev_pc_23/G vinn 0.02115f
+C906 ring_pair_0/dev_pc_38/G ring_pair_0/dev_pc_40/G 0.05589f
+C907 ring_pair_0/dev_ns_21/S ring_pair_0/dev_pc_42/G 0.01005f
+C908 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_75/G 0.18904f
+C909 tapN[11] vinn 0.10797f
+C910 vinp ring_pair_0/dev_pc_53/G 0.02045f
+C911 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_42/G 0
+C912 ring_pair_0/dev_ns_45/S vinp 0.03654f
+C913 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_59/G 0
+C914 tapP[8] ring_pair_0/dev_ps_44/S 0
+C915 ring_pair_0/dev_pc_56/G ring_pair_0/dev_ps_9/G 0.00108f
+C916 tapP[14] VDPWR 0.50254f
+C917 ring_pair_0/dev_pc_9/G tapN[2] 0.05375f
+C918 ring_pair_0/dev_pc_9/S ring_pair_0/dev_ps_9/G 0.17675f
+C919 tapP[9] ring_pair_0/dev_pc_81/G 0.0756f
+C920 ring_pair_0/dev_pc_36/G vinp 0.00135f
+C921 ring_pair_0/dev_pc_24/G ring_pair_0/dev_ns_16/S 0.02018f
+C922 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_80/G 0.18139f
+C923 ring_pair_0/dev_ns_9/S ring_pair_0/dev_ps_9/S 0.00667f
+C924 ring_pair_0/dev_pc_41/G ring_pair_0/dev_pc_42/G 0.05982f
+C925 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_29/G 0.00286f
+C926 ring_pair_0/dev_ps_44/S ring_pair_0/dev_ns_44/S 0.00667f
+C927 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_35/G 0
+C928 ring_pair_0/dev_ps_9/G tapN[13] 0.02772f
+C929 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_83/G 0.05589f
+C930 ring_pair_0/dev_pc_62/G ring_pair_0/dev_pc_67/G 0.05565f
+C931 ring_pair_0/dev_pc_57/G tapP[1] 0.04634f
+C932 ring_pair_0/dev_pc_9/S ring_pair_0/dev_ns_32/S 0
+C933 ring_pair_0/dev_pc_35/G vinn 0.02115f
+C934 ring_pair_0/dev_ps_45/G tapP[6] 0.12114f
+C935 tapP[8] ring_pair_0/dev_pc_87/G 0.07519f
+C936 ring_pair_0/dev_pc_18/G tapN[2] 0.0548f
+C937 vinp ring_pair_0/dev_ns_37/S 0.04272f
+C938 vinp tapN[8] 0
+C939 ring_pair_0/dev_pc_9/S ring_pair_0/dev_nc_6/D 0.00123f
+C940 ring_pair_0/dev_ns_19/S tapN[9] 0
+C941 tapN[3] ring_pair_0/dev_pc_20/G 0.31544f
+C942 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_7/G 0.00525f
+C943 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_9/D 0.08728f
+C944 ring_pair_0/dev_pc_40/G tapN[6] 0.04618f
+C945 ring_pair_0/dev_pc_32/G ring_pair_0/dev_pc_34/G 0.05047f
+C946 ring_pair_0/dev_pc_87/G ring_pair_0/dev_ns_44/S 0.01005f
+C947 ring_pair_0/dev_pc_87/G ring_pair_0/dev_pc_81/G 0.24449f
+C948 ring_pair_0/dev_pc_63/G tapP[11] 0
+C949 tapP[11] ring_pair_0/dev_ns_39/S 0
+C950 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_5/G 0.05565f
+C951 ring_pair_0/dev_ns_33/S vinp 0.04272f
+C952 tapN[3] ring_pair_0/dev_ns_14/S 0
+C953 ring_pair_0/dev_ps_45/G tapP[7] 0.00778f
+C954 ring_pair_0/dev_pc_85/G ring_pair_0/dev_ps_45/G 0.27526f
+C955 tapN[9] ring_pair_0/dev_pc_40/G 0.05186f
+C956 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_38/G 0
+C957 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_47/G 0
+C958 tapP[13] tapP[2] 0.00602f
+C959 tapP[12] ring_pair_0/dev_ns_36/S 0
+C960 vinp tapP[12] 0.02882f
+C961 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_79/G 0
+C962 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_40/G 0.27571f
+C963 ring_pair_0/dev_pc_49/G ring_pair_0/dev_pc_50/G 0.18202f
+C964 tapP[13] ring_pair_0/dev_pc_55/G 0.00145f
+C965 ring_pair_0/dev_ns_43/S tapP[6] 0
+C966 ring_pair_0/dev_ns_15/S ring_pair_0/dev_pc_24/G 0.00634f
+C967 vinp ring_pair_0/dev_pc_89/G 0
+C968 ring_pair_0/dev_pc_51/G ring_pair_0/dev_pc_50/G 0.05982f
+C969 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_14/G 0.00292f
+C970 ring_pair_0/dev_pc_18/G ring_pair_0/dev_ps_14/S 0.02132f
+C971 ring_pair_0/dev_pc_49/G ring_pair_0/dev_pc_55/G 0.29342f
+C972 ring_pair_0/dev_ns_17/S tapN[10] 0
+C973 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_68/G 0.01999f
+C974 ring_pair_0/dev_ps_9/G tapN[7] 0
+C975 tapP[4] ring_pair_0/dev_pc_79/G 0.02468f
+C976 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_67/G 0
+C977 tapP[4] tapP[11] 0.00602f
+C978 ring_pair_0/dev_pc_55/G ring_pair_0/dev_pc_51/G 0.31345f
+C979 ring_pair_0/dev_pc_9/G tapP[2] 0
+C980 ring_pair_0/dev_pc_6/G vinn 0.28436f
+C981 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_55/G 0
+C982 ring_pair_0/dev_ns_34/S tapP[13] 0
+C983 ring_pair_0/dev_pc_30/G ring_pair_0/dev_ns_39/S 0
+C984 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_24/G 0
+C985 ring_pair_0/dev_pc_9/S ring_pair_0/dev_ns_9/S 0.01385f
+C986 ring_pair_0/dev_ps_34/S ring_pair_0/dev_pc_55/G 0.08728f
+C987 ring_pair_0/dev_ps_31/S ring_pair_0/dev_ns_31/S 0.00667f
+C988 ring_pair_0/dev_pc_49/G ring_pair_0/dev_ps_31/S 0.03372f
+C989 vinp ring_pair_0/dev_pc_74/G 0.02045f
+C990 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_86/G 0.05566f
+C991 ring_pair_0/dev_ps_45/G tapP[13] 0.12114f
+C992 tapP[9] VDPWR 0.50254f
+C993 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_22/G 0.29336f
+C994 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_22/S 0.0669f
+C995 ring_pair_0/dev_ps_15/S vinp 0
+C996 ring_pair_0/dev_pc_85/G ring_pair_0/dev_ns_43/S 0
+C997 ring_pair_0/dev_ps_31/S ring_pair_0/dev_pc_51/G 0.07959f
+C998 tapP[4] ring_pair_0/dev_ns_39/S 0
+C999 ring_pair_0/dev_ps_42/S ring_pair_0/dev_pc_81/G 0.00123f
+C1000 ring_pair_0/dev_ps_44/S VDPWR 0.2509f
+C1001 vinn ring_pair_0/dev_pc_14/G 0.02045f
+C1002 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_49/G 0.50138f
+C1003 ring_pair_0/dev_ps_9/G tapP[6] 0
+C1004 tapP[5] ring_pair_0/dev_ns_41/S 0
+C1005 ring_pair_0/dev_pc_43/G ring_pair_0/dev_pc_40/G 0.60191f
+C1006 ring_pair_0/dev_pc_18/G tapP[2] 0
+C1007 ring_pair_0/dev_pc_9/G ring_pair_0/dev_ns_34/S 0
+C1008 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_51/G 0.03922f
+C1009 ring_pair_0/dev_ps_34/S ring_pair_0/dev_ns_34/S 0.00667f
+C1010 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_59/G 0.23466f
+C1011 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_71/G 0
+C1012 tapP[0] ring_pair_0/dev_pc_6/G 0
+C1013 ring_pair_0/dev_pc_30/G vinn 0.28436f
+C1014 ring_pair_0/dev_pc_34/G ring_pair_0/dev_pc_81/G 0
+C1015 tapP[10] ring_pair_0/dev_pc_69/G 0
+C1016 ring_pair_0/dev_pc_43/G tapN[7] 0
+C1017 tapP[4] ring_pair_0/dev_pc_30/G 0
+C1018 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_22/G 0.31345f
+C1019 ring_pair_0/dev_ps_34/S ring_pair_0/dev_ps_45/G 0.07497f
+C1020 vinp tapP[1] 0.02952f
+C1021 ring_pair_0/dev_pc_59/G ring_pair_0/dev_pc_14/G 0.00507f
+C1022 ring_pair_0/dev_pc_35/G ring_pair_0/dev_pc_42/G 0
+C1023 ring_pair_0/dev_ps_18/S ring_pair_0/dev_ps_9/G 0.07511f
+C1024 tapP[0] ring_pair_0/dev_pc_47/G 0.31689f
+C1025 ring_pair_0/dev_pc_87/G VDPWR 0.70266f
+C1026 ring_pair_0/dev_pc_23/G ring_pair_0/dev_pc_22/G 0.18139f
+C1027 ring_pair_0/dev_ns_45/S ring_pair_0/dev_pc_88/G 0.04429f
+C1028 tapN[11] ring_pair_0/dev_pc_22/G 0
+C1029 ring_pair_0/dev_pc_85/G ring_pair_0/dev_ps_9/G 0.00146f
+C1030 ring_pair_0/dev_pc_43/G ring_pair_0/dev_ps_22/S 0.08794f
+C1031 tapN[0] ring_pair_0/dev_pc_2/G 0.31544f
+C1032 vinp ring_pair_0/dev_pc_7/G 0.00135f
+C1033 ring_pair_0/dev_pc_43/G tapP[6] 0
+C1034 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_75/G 0
+C1035 ring_pair_0/dev_pc_9/G ring_pair_0/dev_ns_12/S 0
+C1036 tapN[4] tapN[11] 0.009f
+C1037 ring_pair_0/dev_ns_35/S ring_pair_0/dev_ps_35/S 0.00667f
+C1038 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_71/G 0
+C1039 tapN[2] ring_pair_0/dev_pc_14/G 0.31544f
+C1040 ring_pair_0/dev_pc_68/G ring_pair_0/dev_ps_9/G 0.00108f
+C1041 tapN[3] vinp 0
+C1042 ring_pair_0/dev_pc_41/G ring_pair_0/dev_ps_9/G 0.02125f
+C1043 ring_pair_0/dev_pc_68/G ring_pair_0/dev_pc_75/G 0
+C1044 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_17/G 0.18202f
+C1045 ring_pair_0/dev_pc_32/G vinp 0
+C1046 ring_pair_0/dev_pc_86/G tapN[8] 0.00237f
+C1047 tapP[4] ring_pair_0/dev_pc_71/G 0.31689f
+C1048 ring_pair_0/dev_pc_18/G ring_pair_0/dev_ns_12/S 0.04306f
+C1049 ring_pair_0/dev_ns_20/S ring_pair_0/dev_ps_20/S 0.00667f
+C1050 ring_pair_0/dev_ns_22/S vinp 0
+C1051 ring_pair_0/dev_pc_43/G ring_pair_0/dev_ns_21/S 0.01507f
+C1052 vinn tapN[2] 0.10727f
+C1053 tapP[13] ring_pair_0/dev_ps_9/G 0
+C1054 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_43/G 0
+C1055 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_26/G 0.23466f
+C1056 ring_pair_0/dev_pc_49/G ring_pair_0/dev_ps_9/G 0.0016f
+C1057 ring_pair_0/dev_ps_36/S VDPWR 0.2509f
+C1058 ring_pair_0/dev_ns_37/S ring_pair_0/dev_pc_69/G 0.04306f
+C1059 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_17/G 0.05982f
+C1060 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_8/G 0.00292f
+C1061 ring_pair_0/dev_ps_42/S VDPWR 0.2509f
+C1062 ring_pair_0/dev_pc_26/G vinn 0.02045f
+C1063 ring_pair_0/dev_pc_51/G ring_pair_0/dev_ps_9/G 0.00167f
+C1064 ring_pair_0/dev_ps_43/S tapP[6] 0
+C1065 tapN[2] ring_pair_0/dev_pc_59/G 0.00237f
+C1066 ring_pair_0/dev_pc_9/G ring_pair_0/dev_ps_9/G 0.27571f
+C1067 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_83/G 0
+C1068 ring_pair_0/dev_pc_20/G VDPWR 0.50088f
+C1069 ring_pair_0/dev_pc_41/G ring_pair_0/dev_pc_43/G 0.05566f
+C1070 ring_pair_0/dev_pc_77/G ring_pair_0/dev_pc_34/G 0
+C1071 ring_pair_0/dev_pc_44/G ring_pair_0/dev_pc_87/G 0
+C1072 ring_pair_0/dev_pc_34/G VDPWR 0.82669f
+C1073 ring_pair_0/dev_pc_4/G ring_pair_0/dev_pc_7/G 0
+C1074 ring_pair_0/dev_pc_49/G ring_pair_0/dev_ns_32/S 0.04389f
+C1075 ring_pair_0/dev_pc_6/G tapN[14] 0.0769f
+C1076 ring_pair_0/dev_pc_51/G ring_pair_0/dev_ns_32/S 0.01005f
+C1077 ring_pair_0/dev_pc_61/G ring_pair_0/dev_ps_36/S 0.0928f
+C1078 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_89/G 0.18179f
+C1079 ring_pair_0/dev_ps_37/S ring_pair_0/dev_pc_69/G 0.07959f
+C1080 ring_pair_0/dev_pc_9/G tapN[12] 0
+C1081 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_50/G 0
+C1082 ring_pair_0/dev_ns_14/S VDPWR 0.00471f
+C1083 tapP[8] vinp 0.02882f
+C1084 ring_pair_0/dev_pc_9/S tapP[14] 0
+C1085 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_55/G 0
+C1086 ring_pair_0/dev_pc_18/G ring_pair_0/dev_ps_9/G 0.03951f
+C1087 ring_pair_0/dev_pc_69/G tapP[12] 0
+C1088 ring_pair_0/dev_pc_57/G VDPWR 0.68605f
+C1089 vinn ring_pair_0/dev_pc_42/G 0.21119f
+C1090 ring_pair_0/dev_ns_20/S VDPWR 0.00471f
+C1091 ring_pair_0/dev_pc_63/G tapP[2] 0.0537f
+C1092 ring_pair_0/dev_pc_85/G ring_pair_0/dev_ps_43/S 0.01321f
+C1093 ring_pair_0/dev_pc_36/G tapN[8] 0
+C1094 ring_pair_0/dev_pc_55/G ring_pair_0/dev_pc_63/G 0
+C1095 tapN[0] vinp 0
+C1096 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_80/G 0.01999f
+C1097 ring_pair_0/dev_pc_5/G ring_pair_0/dev_pc_49/G 0.00286f
+C1098 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_9/D 0.02149f
+C1099 ring_pair_0/dev_pc_65/G ring_pair_0/dev_pc_20/G 0.00507f
+C1100 ring_pair_0/dev_pc_23/G ring_pair_0/dev_ps_9/G 0.02068f
+C1101 ring_pair_0/dev_pc_26/G ring_pair_0/dev_pc_71/G 0.00507f
+C1102 ring_pair_0/dev_pc_55/G ring_pair_0/dev_pc_47/G 0
+C1103 ring_pair_0/dev_pc_5/G ring_pair_0/dev_pc_51/G 0
+C1104 ring_pair_0/dev_pc_18/G tapN[12] 0.0769f
+C1105 ring_pair_0/dev_pc_2/G VDPWR 0.50088f
+C1106 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_22/G 0
+C1107 vinp ring_pair_0/dev_pc_81/G 0.17958f
+C1108 vinp ring_pair_0/dev_ns_44/S 0.04272f
+C1109 tapP[10] ring_pair_0/dev_pc_74/G 0.31689f
+C1110 ring_pair_0/dev_pc_20/G ring_pair_0/dev_pc_28/G 0
+C1111 tapN[11] ring_pair_0/dev_ps_9/G 0.02772f
+C1112 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_79/G 0.17629f
+C1113 ring_pair_0/dev_ps_45/G tapP[11] 0.12114f
+C1114 ring_pair_0/dev_pc_34/G ring_pair_0/dev_pc_28/G 0.29336f
+C1115 tapN[14] vinn 0.10727f
+C1116 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_61/G 0.30727f
+C1117 ring_pair_0/dev_pc_22/G ring_pair_0/dev_pc_14/G 0
+C1118 ring_pair_0/dev_pc_69/G ring_pair_0/dev_pc_74/G 0
+C1119 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_11/G 0
+C1120 tapN[5] ring_pair_0/dev_pc_34/G 0.04632f
+C1121 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_63/G 0.03906f
+C1122 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_22/G 0
+C1123 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_68/G 0
+C1124 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_62/G 0
+C1125 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_47/G 0.01999f
+C1126 ring_pair_0/dev_ps_37/S ring_pair_0/dev_ns_37/S 0.00667f
+C1127 tapN[9] ring_pair_0/dev_pc_35/G 0.31544f
+C1128 vinn ring_pair_0/dev_pc_22/G 0.03743f
+C1129 vinp ring_pair_0/dev_ps_20/S 0
+C1130 tapN[4] ring_pair_0/dev_pc_30/G 0.0548f
+C1131 ring_pair_0/dev_pc_35/G ring_pair_0/dev_ps_9/G 0.02068f
+C1132 tapP[9] tapP[5] 0.00602f
+C1133 tapP[2] ring_pair_0/dev_pc_59/G 0.31689f
+C1134 tapN[4] vinn 0.10727f
+C1135 ring_pair_0/dev_pc_55/G ring_pair_0/dev_pc_59/G 0
+C1136 vinp ring_pair_0/dev_ps_16/S 0
+C1137 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_45/S 0.0669f
+C1138 ring_pair_0/dev_pc_4/G tapN[0] 0.05387f
+C1139 ring_pair_0/dev_pc_38/G vinn 0.02045f
+C1140 tapP[0] ring_pair_0/dev_pc_55/G 0.02468f
+C1141 vinp ring_pair_0/dev_pc_8/G 0
+C1142 ring_pair_0/dev_ps_12/S ring_pair_0/dev_pc_7/G 0.02172f
+C1143 ring_pair_0/dev_ps_45/G tapP[4] 0.12114f
+C1144 tapN[9] ring_pair_0/dev_pc_80/G 0.00237f
+C1145 tapP[1] ring_pair_0/dev_pc_53/G 0.31689f
+C1146 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_24/G 0
+C1147 ring_pair_0/dev_ps_8/S vinp 0
+C1148 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_19/S 0.07511f
+C1149 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_17/G 0
+C1150 tapP[0] ring_pair_0/dev_ps_31/S 0
+C1151 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_80/G 0.00108f
+C1152 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_59/G 0.01999f
+C1153 ring_pair_0/dev_pc_35/G ring_pair_0/dev_pc_43/G 0
+C1154 ring_pair_0/dev_pc_75/G ring_pair_0/dev_pc_80/G 0
+C1155 ring_pair_0/dev_pc_22/G tapN[2] 0.02468f
+C1156 ring_pair_0/dev_pc_7/G ring_pair_0/dev_pc_53/G 0
+C1157 ring_pair_0/dev_pc_79/G ring_pair_0/dev_ps_9/G 0.00156f
+C1158 tapP[0] ring_pair_0/dev_ps_45/G 0.12114f
+C1159 ring_pair_0/dev_ps_17/S ring_pair_0/dev_pc_34/G 0.0205f
+C1160 vinn ring_pair_0/dev_ns_12/S 0.04272f
+C1161 tapN[4] ring_pair_0/dev_pc_71/G 0.00237f
+C1162 ring_pair_0/dev_ps_9/G tapP[11] 0
+C1163 vinp ring_pair_0/dev_pc_77/G 0.02045f
+C1164 VDPWR ring_pair_0/dev_ns_36/S 0.00471f
+C1165 vinp VDPWR 0.46091f
+C1166 ring_pair_0/dev_pc_79/G ring_pair_0/dev_pc_75/G 0.31345f
+C1167 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_24/G 0.25793f
+C1168 vinp ring_pair_0/dev_ns_13/S 0
+C1169 ring_pair_0/dev_pc_75/G tapP[11] 0
+C1170 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_71/G 0.01999f
+C1171 ring_pair_0/dev_pc_6/G ring_pair_0/dev_ps_9/G 0.03968f
+C1172 ring_pair_0/dev_pc_26/G ring_pair_0/dev_pc_22/G 0
+C1173 vinn ring_pair_0/dev_pc_17/G 0.02045f
+C1174 ring_pair_0/dev_pc_23/G ring_pair_0/dev_pc_24/G 0.05476f
+C1175 ring_pair_0/dev_pc_34/G ring_pair_0/dev_ns_40/S 0
+C1176 ring_pair_0/dev_pc_63/G ring_pair_0/dev_ps_9/G 0.00167f
+C1177 tapP[3] vinp 0.02952f
+C1178 tapN[11] ring_pair_0/dev_pc_24/G 0.0765f
+C1179 vinn tapN[6] 0.10727f
+C1180 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_47/G 0.00108f
+C1181 ring_pair_0/dev_pc_61/G ring_pair_0/dev_ns_36/S 0.04389f
+C1182 tapN[4] ring_pair_0/dev_pc_26/G 0.31544f
+C1183 vinp ring_pair_0/dev_pc_61/G 0.0364f
+C1184 ring_pair_0/dev_pc_29/G ring_pair_0/dev_pc_79/G 0
+C1185 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_14/G 0.02068f
+C1186 ring_pair_0/dev_pc_83/G ring_pair_0/dev_pc_42/G 0
+C1187 ring_pair_0/dev_pc_75/G ring_pair_0/dev_ns_39/S 0.04306f
+C1188 tapN[9] ring_pair_0/dev_pc_30/G 0
+C1189 ring_pair_0/dev_pc_4/G ring_pair_0/dev_pc_8/G 0
+C1190 ring_pair_0/dev_pc_11/G vinp 0
+C1191 ring_pair_0/dev_pc_65/G vinp 0.02045f
+C1192 tapP[8] ring_pair_0/dev_pc_86/G 0.31689f
+C1193 ring_pair_0/dev_pc_6/G ring_pair_0/dev_nc_6/D 0.0239f
+C1194 tapP[8] ring_pair_0/dev_pc_88/G 0.05376f
+C1195 tapN[9] vinn 0.10797f
+C1196 ring_pair_0/dev_ns_33/S tapP[1] 0
+C1197 ring_pair_0/dev_nc_9/D vinp 0
+C1198 ring_pair_0/dev_pc_30/G ring_pair_0/dev_ps_9/G 0.03951f
+C1199 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_32/G 0.21809f
+C1200 vinp ring_pair_0/dev_pc_28/G 0.00139f
+C1201 ring_pair_0/dev_ps_14/S ring_pair_0/dev_pc_22/G 0.00835f
+C1202 ring_pair_0/dev_pc_4/G ring_pair_0/dev_ps_8/S 0.03372f
+C1203 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_75/G 0.00523f
+C1204 ring_pair_0/dev_ns_12/S tapN[2] 0
+C1205 ring_pair_0/dev_ps_9/G vinn 0.94252f
+C1206 tapP[4] ring_pair_0/dev_ps_9/G 0
+C1207 ring_pair_0/dev_pc_18/G ring_pair_0/dev_ns_35/S 0
+C1208 tapN[14] ring_pair_0/dev_pc_50/G 0.00237f
+C1209 ring_pair_0/dev_pc_86/G ring_pair_0/dev_pc_81/G 0
+C1210 ring_pair_0/dev_pc_6/G ring_pair_0/dev_pc_5/G 0.05982f
+C1211 ring_pair_0/dev_ns_33/S ring_pair_0/dev_pc_7/G 0
+C1212 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_81/G 0.19341f
+C1213 ring_pair_0/dev_ps_36/S ring_pair_0/dev_pc_67/G 0.0205f
+C1214 ring_pair_0/dev_pc_34/G tapP[5] 0
+C1215 tapN[5] vinp 0
+C1216 tapP[9] ring_pair_0/dev_pc_40/G 0
+C1217 ring_pair_0/dev_pc_88/G ring_pair_0/dev_ns_44/S 0.01507f
+C1218 ring_pair_0/dev_ns_17/S ring_pair_0/dev_pc_34/G 0.01385f
+C1219 ring_pair_0/dev_ps_13/S vinp 0
+C1220 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_62/G 0.05982f
+C1221 tapP[4] ring_pair_0/dev_pc_75/G 0.0537f
+C1222 tapP[10] ring_pair_0/dev_pc_81/G 0
+C1223 vinn tapN[12] 0.10727f
+C1224 ring_pair_0/dev_pc_4/G VDPWR 0.98117f
+C1225 ring_pair_0/dev_ns_18/S ring_pair_0/dev_pc_34/G 0.00123f
+C1226 ring_pair_0/dev_pc_55/G ring_pair_0/dev_pc_50/G 0.05565f
+C1227 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_59/G 0.00108f
+C1228 ring_pair_0/dev_pc_38/G ring_pair_0/dev_pc_42/G 0.23466f
+C1229 ring_pair_0/dev_pc_20/G ring_pair_0/dev_pc_67/G 0
+C1230 ring_pair_0/dev_pc_29/G ring_pair_0/dev_pc_30/G 0.05982f
+C1231 vinp ring_pair_0/dev_pc_6/D 0
+C1232 vinn ring_pair_0/dev_nc_6/D 0.04272f
+C1233 tapP[0] ring_pair_0/dev_ps_9/G 0
+C1234 ring_pair_0/dev_pc_49/G tapP[14] 0.00145f
+C1235 ring_pair_0/dev_pc_29/G vinn 0.02045f
+C1236 ring_pair_0/dev_pc_73/G ring_pair_0/dev_pc_34/G 0
+C1237 ring_pair_0/dev_pc_51/G tapP[14] 0.07519f
+C1238 ring_pair_0/dev_pc_43/G vinn 0.02356f
+C1239 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_71/G 0.00108f
+C1240 ring_pair_0/dev_pc_87/G ring_pair_0/dev_pc_40/G 0
+C1241 ring_pair_0/dev_ps_40/S tapP[10] 0
+C1242 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_67/G 0
+C1243 ring_pair_0/dev_pc_6/G ring_pair_0/dev_ns_9/S 0.01005f
+C1244 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_83/G 0.01999f
+C1245 ring_pair_0/dev_pc_5/G vinn 0.02045f
+C1246 ring_pair_0/dev_pc_38/G ring_pair_0/dev_pc_83/G 0.00507f
+C1247 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_50/G 0.02055f
+C1248 tapP[9] tapP[6] 0.00602f
+C1249 ring_pair_0/dev_pc_75/G ring_pair_0/dev_pc_71/G 0.23466f
+C1250 ring_pair_0/dev_ns_34/S ring_pair_0/dev_pc_55/G 0.04429f
+C1251 ring_pair_0/dev_ps_9/G tapN[2] 0.02772f
+C1252 ring_pair_0/dev_ps_45/G tapP[2] 0.12114f
+C1253 vinp ring_pair_0/dev_ns_8/S 0
+C1254 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_55/G 0.17629f
+C1255 ring_pair_0/dev_pc_24/G tapP[11] 0
+C1256 ring_pair_0/dev_ps_21/S VDPWR 0.2509f
+C1257 ring_pair_0/dev_ns_43/S ring_pair_0/dev_pc_42/G 0
+C1258 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_81/G 0.00525f
+C1259 tapN[12] tapN[2] 0.009f
+C1260 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_56/G 0.05476f
+C1261 ring_pair_0/dev_pc_26/G ring_pair_0/dev_ps_9/G 0.02068f
+C1262 ring_pair_0/dev_ps_17/S vinp 0
+C1263 ring_pair_0/dev_pc_57/G ring_pair_0/dev_ps_35/S 0.02172f
+C1264 ring_pair_0/dev_pc_63/G ring_pair_0/dev_pc_24/G 0.00206f
+C1265 ring_pair_0/dev_pc_26/G ring_pair_0/dev_pc_75/G 0.00292f
+C1266 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_31/S 0.07497f
+C1267 tapN[3] ring_pair_0/dev_ps_15/S 0
+C1268 ring_pair_0/dev_pc_42/G tapN[6] 0.05279f
+C1269 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_57/G 0
+C1270 ring_pair_0/dev_pc_24/G ring_pair_0/dev_ns_39/S 0
+C1271 vinp ring_pair_0/dev_ns_16/S 0
+C1272 tapP[10] ring_pair_0/dev_ps_41/S 0
+C1273 tapP[1] ring_pair_0/dev_pc_7/G 0
+C1274 ring_pair_0/dev_pc_85/G tapP[9] 0.05505f
+C1275 ring_pair_0/dev_pc_87/G tapP[6] 0.05169f
+C1276 ring_pair_0/dev_ns_9/S vinn 0.04272f
+C1277 vinp tapN[1] 0
+C1278 ring_pair_0/dev_pc_85/G ring_pair_0/dev_ps_44/S 0.0928f
+C1279 ring_pair_0/dev_pc_69/G ring_pair_0/dev_ps_38/S 0.00123f
+C1280 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_2/G 0
+C1281 ring_pair_0/dev_ns_19/S ring_pair_0/dev_pc_34/G 0.04429f
+C1282 tapN[9] ring_pair_0/dev_pc_42/G 0
+C1283 vinp ring_pair_0/dev_ns_40/S 0.04272f
+C1284 ring_pair_0/dev_pc_86/G VDPWR 0.51001f
+C1285 ring_pair_0/dev_pc_79/G ring_pair_0/dev_ns_41/S 0.00123f
+C1286 ring_pair_0/dev_pc_88/G VDPWR 0.81083f
+C1287 ring_pair_0/dev_pc_36/G ring_pair_0/dev_ps_20/S 0.02172f
+C1288 tapP[10] VDPWR 0.50254f
+C1289 ring_pair_0/dev_pc_30/G ring_pair_0/dev_pc_24/G 0.25006f
+C1290 ring_pair_0/dev_pc_8/G ring_pair_0/dev_pc_53/G 0.00507f
+C1291 ring_pair_0/dev_ps_9/G ring_pair_0/dev_ps_14/S 0.07511f
+C1292 ring_pair_0/dev_ps_9/S vinp 0
+C1293 ring_pair_0/dev_pc_83/G tapN[6] 0.00237f
+C1294 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_42/G 0.03558f
+C1295 ring_pair_0/dev_ps_12/S VDPWR 0.2509f
+C1296 ring_pair_0/dev_pc_24/G vinn 0.17958f
+C1297 ring_pair_0/dev_pc_30/G tapN[10] 0.0769f
+C1298 ring_pair_0/dev_pc_22/G ring_pair_0/dev_pc_17/G 0.05565f
+C1299 ring_pair_0/dev_ps_14/S tapN[12] 0
+C1300 ring_pair_0/dev_pc_69/G VDPWR 0.68605f
+C1301 tapP[7] ring_pair_0/dev_pc_87/G 0.00593f
+C1302 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_87/G 0.12999f
+C1303 ring_pair_0/dev_pc_34/G ring_pair_0/dev_pc_40/G 0.30161f
+C1304 vinn tapN[10] 0.10727f
+C1305 ring_pair_0/dev_pc_4/G ring_pair_0/dev_ns_8/S 0.01662f
+C1306 ring_pair_0/dev_pc_63/G ring_pair_0/dev_ns_35/S 0.04306f
+C1307 ring_pair_0/dev_ps_9/G tapN[14] 0.02828f
+C1308 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_83/G 0.00108f
+C1309 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_50/G 0.00108f
+C1310 tapP[3] ring_pair_0/dev_pc_69/G 0.04634f
+C1311 ring_pair_0/dev_ns_17/S vinp 0
+C1312 vinp tapP[5] 0.02952f
+C1313 ring_pair_0/dev_pc_53/G VDPWR 0.51004f
+C1314 ring_pair_0/dev_pc_57/G ring_pair_0/dev_ps_33/S 0.07959f
+C1315 ring_pair_0/dev_ps_9/G tapP[2] 0
+C1316 ring_pair_0/dev_ns_45/S VDPWR 0.00471f
+C1317 ring_pair_0/dev_pc_61/G ring_pair_0/dev_pc_69/G 0
+C1318 ring_pair_0/dev_pc_30/G ring_pair_0/dev_ns_41/S 0
+C1319 ring_pair_0/dev_pc_55/G ring_pair_0/dev_ps_9/G 0.00156f
+C1320 ring_pair_0/dev_ns_15/S vinp 0
+C1321 ring_pair_0/dev_ns_20/S ring_pair_0/dev_pc_40/G 0
+C1322 ring_pair_0/dev_pc_41/G ring_pair_0/dev_pc_87/G 0
+C1323 vinp ring_pair_0/dev_ns_18/S 0
+C1324 ring_pair_0/dev_pc_43/G ring_pair_0/dev_pc_42/G 0.61835f
+C1325 ring_pair_0/dev_pc_38/G tapN[6] 0.31544f
+C1326 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_22/G 0.17675f
+C1327 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_71/G 0
+C1328 ring_pair_0/dev_pc_67/G ring_pair_0/dev_ns_36/S 0.01385f
+C1329 ring_pair_0/dev_pc_65/G ring_pair_0/dev_pc_69/G 0.21809f
+C1330 ring_pair_0/dev_pc_81/G ring_pair_0/dev_pc_74/G 0
+C1331 vinp ring_pair_0/dev_pc_67/G 0.03743f
+C1332 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_77/G 0
+C1333 ring_pair_0/dev_pc_36/G VDPWR 0.67205f
+C1334 ring_pair_0/dev_pc_28/G ring_pair_0/dev_pc_69/G 0
+C1335 ring_pair_0/dev_pc_61/G ring_pair_0/dev_pc_53/G 0
+C1336 tapN[4] ring_pair_0/dev_ps_9/G 0.02772f
+C1337 ring_pair_0/dev_pc_73/G vinp 0.0364f
+C1338 ring_pair_0/dev_pc_55/G ring_pair_0/dev_ns_32/S 0.01385f
+C1339 vinp ring_pair_0/dev_ns_38/S 0.04272f
+C1340 ring_pair_0/dev_pc_22/G tapN[12] 0.052f
+C1341 ring_pair_0/dev_pc_4/G ring_pair_0/dev_ps_9/S 0.0928f
+C1342 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_9/G 0.00215f
+C1343 ring_pair_0/dev_pc_43/G ring_pair_0/dev_pc_83/G 0
+C1344 ring_pair_0/dev_pc_88/G ring_pair_0/dev_pc_44/G 0.00286f
+C1345 ring_pair_0/dev_ns_37/S VDPWR 0.00471f
+C1346 ring_pair_0/dev_pc_56/G vinp 0.02115f
+C1347 ring_pair_0/dev_pc_38/G ring_pair_0/dev_ps_9/G 0.02068f
+C1348 ring_pair_0/dev_pc_5/G tapN[14] 0.31544f
+C1349 tapN[8] VDPWR 0.24198f
+C1350 ring_pair_0/dev_pc_26/G ring_pair_0/dev_pc_24/G 0.04076f
+C1351 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_75/G 0.03906f
+C1352 ring_pair_0/dev_pc_5/G ring_pair_0/dev_pc_50/G 0.00507f
+C1353 ring_pair_0/dev_ps_42/S ring_pair_0/dev_pc_85/G 0.02149f
+C1354 ring_pair_0/dev_ps_18/S ring_pair_0/dev_pc_34/G 0.00835f
+C1355 ring_pair_0/dev_pc_6/G tapP[14] 0
+C1356 ring_pair_0/dev_pc_9/S vinp 0.0014f
+C1357 ring_pair_0/dev_pc_5/G ring_pair_0/dev_pc_55/G 0
+C1358 tapP[3] ring_pair_0/dev_ns_37/S 0
+C1359 ring_pair_0/dev_pc_62/G ring_pair_0/dev_pc_22/G 0
+C1360 ring_pair_0/dev_pc_85/G ring_pair_0/dev_pc_34/G 0.00204f
+C1361 vinp tapN[13] 0
+C1362 ring_pair_0/dev_ns_33/S VDPWR 0.00471f
+C1363 ring_pair_0/dev_pc_36/G ring_pair_0/dev_pc_28/G 0
+C1364 ring_pair_0/dev_ps_37/S VDPWR 0.2509f
+C1365 ring_pair_0/dev_pc_24/G ring_pair_0/dev_ps_14/S 0.07959f
+C1366 tapP[12] VDPWR 0.50254f
+C1367 tapP[9] ring_pair_0/dev_ns_42/S 0
+C1368 ring_pair_0/dev_ns_9/S tapN[14] 0
+C1369 tapN[5] ring_pair_0/dev_pc_36/G 0.04664f
+C1370 ring_pair_0/dev_pc_38/G ring_pair_0/dev_pc_43/G 0.03764f
+C1371 ring_pair_0/dev_ps_39/S ring_pair_0/dev_pc_69/G 0.02172f
+C1372 ring_pair_0/dev_pc_89/G VDPWR 0.51434f
+C1373 tapP[3] ring_pair_0/dev_ps_37/S 0
+C1374 ring_pair_0/dev_ps_45/G ring_pair_0/dev_pc_62/G 0.02055f
+C1375 tapN[9] tapN[6] 0.009f
+C1376 ring_pair_0/dev_ns_19/S vinp 0
+C1377 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_17/G 0.02125f
+C1378 ring_pair_0/dev_pc_32/G ring_pair_0/dev_pc_81/G 0.00292f
+C1379 tapP[3] tapP[12] 0.00602f
+C1380 ring_pair_0/dev_ps_9/G tapN[6] 0.02772f
+C1381 ring_pair_0/dev_pc_61/G tapP[12] 0.00145f
+C1382 tapN[12] ring_pair_0/dev_pc_17/G 0.31544f
+C1383 ring_pair_0/dev_pc_74/G VDPWR 0.51001f
+C1384 tapP[10] ring_pair_0/dev_ns_40/S 0
+C1385 tapN[9] ring_pair_0/dev_ps_9/G 0.02772f
+C1386 vinp ring_pair_0/dev_pc_40/G 0.00139f
+C1387 ring_pair_0/dev_pc_9/S ring_pair_0/dev_pc_4/G 0.29342f
+C1388 ring_pair_0/dev_ps_15/S VDPWR 0.2509f
+C1389 ring_pair_0/dev_pc_9/G ring_pair_0/dev_pc_20/G 0
+C1390 tapP[0] tapP[14] 0.00602f
+C1391 ring_pair_0/dev_pc_57/G tapP[13] 0.0756f
+C1392 ring_pair_0/dev_pc_7/G ring_pair_0/dev_pc_8/G 0.21809f
+C1393 ring_pair_0/dev_pc_24/G ring_pair_0/dev_pc_22/G 0.438f
+C1394 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_49/G 0
+C1395 ring_pair_0/dev_pc_75/G ring_pair_0/dev_ps_9/G 0.00167f
+C1396 ring_pair_0/dev_ps_45/G ring_pair_0/dev_ps_43/S 0.07497f
+C1397 tapP[9] ring_pair_0/dev_pc_80/G 0.31689f
+C1398 ring_pair_0/dev_pc_62/G ring_pair_0/dev_pc_17/G 0.00507f
+C1399 tapN[4] ring_pair_0/dev_pc_24/G 0.00523f
+C1400 ring_pair_0/dev_ps_9/G tapN[12] 0.02828f
+C1401 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_51/G 0.25793f
+C1402 ring_pair_0/dev_pc_43/G tapN[6] 0.06656f
+C1403 tapN[1] ring_pair_0/dev_pc_53/G 0.00237f
+C1404 tapP[9] ring_pair_0/dev_pc_79/G 0.00145f
+C1405 tapP[1] VDPWR 0.50252f
+C1406 ring_pair_0/dev_pc_49/G ring_pair_0/dev_pc_2/G 0
+C1407 ring_pair_0/dev_pc_57/G ring_pair_0/dev_pc_9/G 0
+C1408 ring_pair_0/dev_pc_18/G ring_pair_0/dev_pc_20/G 0.05175f
+C1409 vinp ring_pair_0/dev_ps_22/S 0
+C1410 tapP[8] ring_pair_0/dev_pc_81/G 0
+C1411 tapP[8] ring_pair_0/dev_ns_44/S 0
+C1412 ring_pair_0/dev_pc_57/G ring_pair_0/dev_ps_34/S 0.00123f
+C1413 tapN[4] tapN[10] 0.009f
+C1414 tapP[10] tapP[5] 0.00602f
+C1415 ring_pair_0/dev_pc_51/G ring_pair_0/dev_pc_2/G 0.00292f
+C1416 tapN[9] ring_pair_0/dev_pc_43/G 0
+C1417 vinp tapP[6] 0.02882f
+C1418 ring_pair_0/dev_pc_29/G ring_pair_0/dev_ps_9/G 0.02125f
+C1419 ring_pair_0/dev_pc_44/G ring_pair_0/dev_pc_89/G 0.00507f
+C1420 ring_pair_0/dev_ps_9/G ring_pair_0/dev_pc_9/D 0.07511f
+C1421 ring_pair_0/dev_pc_7/G VDPWR 0.67435f
+C1422 ring_pair_0/dev_ps_15/S ring_pair_0/dev_pc_28/G 0.02149f
+C1423 ring_pair_0/dev_pc_29/G ring_pair_0/dev_pc_75/G 0
+C1424 ring_pair_0/dev_ns_35/S tapP[2] 0
+C1425 tapN[14] VGND 0.63101f
+C1426 ring_pair_0/dev_ps_14/S VGND 0.01292f ; **FLOATING
+C1427 ring_pair_0/dev_pc_41/G VGND 0.55459f ; **FLOATING
+C1428 ring_pair_0/dev_pc_5/G VGND 0.55459f ; **FLOATING
+C1429 ring_pair_0/dev_pc_57/G VGND 1.15132f ; **FLOATING
+C1430 tapP[12] VGND 0.36813f
+C1431 ring_pair_0/dev_pc_74/G VGND 0.54819f ; **FLOATING
+C1432 ring_pair_0/dev_pc_88/G VGND 1.08904f ; **FLOATING
+C1433 ring_pair_0/dev_ps_13/S VGND 0.01292f ; **FLOATING
+C1434 ring_pair_0/dev_ps_35/S VGND 0.01292f ; **FLOATING
+C1435 tapP[14] VGND 0.36813f
+C1436 ring_pair_0/dev_pc_50/G VGND 0.54819f ; **FLOATING
+C1437 ring_pair_0/dev_pc_62/G VGND 0.54819f ; **FLOATING
+C1438 ring_pair_0/dev_pc_79/G VGND 1.00392f ; **FLOATING
+C1439 tapP[6] VGND 0.36813f
+C1440 ring_pair_0/dev_pc_9/S VGND 1.02511f ; **FLOATING
+C1441 ring_pair_0/dev_ps_12/S VGND 0.01292f ; **FLOATING
+C1442 ring_pair_0/dev_ps_34/S VGND 0.01292f ; **FLOATING
+C1443 tapN[0] VGND 0.65586f
+C1444 ring_pair_0/dev_ns_36/S VGND 0.19788f ; **FLOATING
+C1445 ring_pair_0/dev_pc_67/G VGND 1.00907f ; **FLOATING
+C1446 tapP[4] VGND 0.36813f
+C1447 ring_pair_0/dev_pc_83/G VGND 0.54816f ; **FLOATING
+C1448 ring_pair_0/dev_pc_9/D VGND 0.01292f ; **FLOATING
+C1449 ring_pair_0/dev_ps_33/S VGND 0.01292f ; **FLOATING
+C1450 ring_pair_0/dev_ps_44/S VGND 0.01292f ; **FLOATING
+C1451 ring_pair_0/dev_pc_71/G VGND 0.54816f ; **FLOATING
+C1452 ring_pair_0/dev_pc_87/G VGND 1.37313f ; **FLOATING
+C1453 ring_pair_0/dev_ns_43/S VGND 0.19788f ; **FLOATING
+C1454 ring_pair_0/dev_pc_2/G VGND 0.55456f ; **FLOATING
+C1455 ring_pair_0/dev_pc_6/D VGND 0.01292f ; **FLOATING
+C1456 ring_pair_0/dev_ps_21/S VGND 0.01292f ; **FLOATING
+C1457 ring_pair_0/dev_ps_32/S VGND 0.01292f ; **FLOATING
+C1458 ring_pair_0/dev_pc_6/G VGND 1.23881f ; **FLOATING
+C1459 ring_pair_0/dev_pc_4/G VGND 1.04883f ; **FLOATING
+C1460 tapP[9] VGND 0.36813f
+C1461 ring_pair_0/dev_ps_20/S VGND 0.01292f ; **FLOATING
+C1462 ring_pair_0/dev_ps_42/S VGND 0.01292f ; **FLOATING
+C1463 VDPWR VGND 98.28992f
+C1464 ring_pair_0/dev_ps_41/S VGND 0.01292f ; **FLOATING
+C1465 ring_pair_0/dev_ps_40/S VGND 0.01292f ; **FLOATING
+C1466 ring_pair_0/dev_ns_19/S VGND 0.19788f ; **FLOATING
+C1467 ring_pair_0/dev_ns_18/S VGND 0.19788f ; **FLOATING
+C1468 ring_pair_0/dev_ns_17/S VGND 0.19788f ; **FLOATING
+C1469 ring_pair_0/dev_ns_39/S VGND 0.19788f ; **FLOATING
+C1470 ring_pair_0/dev_ns_16/S VGND 0.19788f ; **FLOATING
+C1471 ring_pair_0/dev_ns_15/S VGND 0.19788f ; **FLOATING
+C1472 ring_pair_0/dev_ns_37/S VGND 0.19788f ; **FLOATING
+C1473 ring_pair_0/dev_ns_14/S VGND 0.19788f ; **FLOATING
+C1474 ring_pair_0/dev_ns_13/S VGND 0.19788f ; **FLOATING
+C1475 ring_pair_0/dev_ns_35/S VGND 0.19788f ; **FLOATING
+C1476 ring_pair_0/dev_ns_12/S VGND 0.19788f ; **FLOATING
+C1477 ring_pair_0/dev_ps_45/G VGND 8.59968f ; **FLOATING
+C1478 vinp VGND 19.45951f
+C1479 ring_pair_0/dev_ns_34/S VGND 0.19788f ; **FLOATING
+C1480 ring_pair_0/dev_ns_45/S VGND 0.20199f ; **FLOATING
+C1481 ring_pair_0/dev_nc_9/D VGND 0.19788f ; **FLOATING
+C1482 ring_pair_0/dev_ns_33/S VGND 0.19788f ; **FLOATING
+C1483 ring_pair_0/dev_ns_44/S VGND 0.19788f ; **FLOATING
+C1484 ring_pair_0/dev_ps_31/S VGND 0.01292f ; **FLOATING
+C1485 ring_pair_0/dev_ns_21/S VGND 0.19788f ; **FLOATING
+C1486 ring_pair_0/dev_nc_6/D VGND 0.19788f ; **FLOATING
+C1487 ring_pair_0/dev_ns_32/S VGND 0.19788f ; **FLOATING
+C1488 ring_pair_0/dev_ps_38/S VGND 0.01292f ; **FLOATING
+C1489 ring_pair_0/dev_ns_20/S VGND 0.19788f ; **FLOATING
+C1490 ring_pair_0/dev_ns_42/S VGND 0.19788f ; **FLOATING
+C1491 ring_pair_0/dev_ps_45/S VGND 0.01292f ; **FLOATING
+C1492 ring_pair_0/dev_ns_41/S VGND 0.19788f ; **FLOATING
+C1493 ring_pair_0/dev_ps_22/S VGND 0.01847f ; **FLOATING
+C1494 ring_pair_0/dev_ns_40/S VGND 0.19788f ; **FLOATING
+C1495 ring_pair_0/dev_ns_9/S VGND 0.19788f ; **FLOATING
+C1496 ring_pair_0/dev_ns_8/S VGND 0.19788f ; **FLOATING
+C1497 ring_pair_0/dev_pc_20/G VGND 0.55456f ; **FLOATING
+C1498 ring_pair_0/dev_ps_36/S VGND 0.01292f ; **FLOATING
+C1499 tapN[10] VGND 0.63101f
+C1500 ring_pair_0/dev_pc_24/G VGND 1.16497f ; **FLOATING
+C1501 ring_pair_0/dev_ps_43/S VGND 0.01292f ; **FLOATING
+C1502 ring_pair_0/dev_pc_43/G VGND 1.08436f ; **FLOATING
+C1503 ring_pair_0/dev_pc_29/G VGND 0.55459f ; **FLOATING
+C1504 tapN[12] VGND 0.63101f
+C1505 tapN[6] VGND 0.63101f
+C1506 ring_pair_0/dev_pc_34/G VGND 1.01996f ; **FLOATING
+C1507 ring_pair_0/dev_pc_17/G VGND 0.55459f ; **FLOATING
+C1508 ring_pair_0/dev_pc_38/G VGND 0.55456f ; **FLOATING
+C1509 tapN[4] VGND 0.63101f
+C1510 ring_pair_0/dev_pc_22/G VGND 1.02511f ; **FLOATING
+C1511 ring_pair_0/dev_pc_55/G VGND 1.00907f ; **FLOATING
+C1512 tapP[2] VGND 0.36813f
+C1513 ring_pair_0/dev_pc_42/G VGND 1.45627f ; **FLOATING
+C1514 ring_pair_0/dev_pc_26/G VGND 0.55456f ; **FLOATING
+C1515 tapN[2] VGND 0.63101f
+C1516 tapP[0] VGND 0.3844f
+C1517 ring_pair_0/dev_pc_59/G VGND 0.54816f ; **FLOATING
+C1518 ring_pair_0/dev_pc_75/G VGND 1.21528f ; **FLOATING
+C1519 ring_pair_0/dev_ps_9/G VGND 10.75782f ; **FLOATING
+C1520 vinn VGND 19.75677f
+C1521 tapN[9] VGND 0.63101f
+C1522 ring_pair_0/dev_pc_30/G VGND 1.228f ; **FLOATING
+C1523 ring_pair_0/dev_pc_14/G VGND 0.55456f ; **FLOATING
+C1524 ring_pair_0/dev_pc_47/G VGND 0.54816f ; **FLOATING
+C1525 ring_pair_0/dev_pc_63/G VGND 1.21528f ; **FLOATING
+C1526 tapP[11] VGND 0.36813f
+C1527 ring_pair_0/dev_pc_80/G VGND 0.54817f ; **FLOATING
+C1528 ring_pair_0/dev_ps_19/S VGND 0.01292f ; **FLOATING
+C1529 ring_pair_0/dev_pc_35/G VGND 0.55456f ; **FLOATING
+C1530 tapN[11] VGND 0.63101f
+C1531 ring_pair_0/dev_pc_23/G VGND 0.55456f ; **FLOATING
+C1532 ring_pair_0/dev_pc_18/G VGND 1.228f ; **FLOATING
+C1533 ring_pair_0/dev_pc_9/G VGND 0.93576f ; **FLOATING
+C1534 ring_pair_0/dev_pc_51/G VGND 1.22609f ; **FLOATING
+C1535 ring_pair_0/dev_ns_31/S VGND 0.19788f ; **FLOATING
+C1536 ring_pair_0/dev_pc_49/G VGND 1.03279f ; **FLOATING
+C1537 tapP[13] VGND 0.36813f
+C1538 ring_pair_0/dev_pc_68/G VGND 0.54817f ; **FLOATING
+C1539 ring_pair_0/dev_pc_85/G VGND 0.88351f ; **FLOATING
+C1540 tapP[7] VGND 0.47722f
+C1541 ring_pair_0/dev_ps_18/S VGND 0.01292f ; **FLOATING
+C1542 tapN[7] VGND 0.79049f
+C1543 ring_pair_0/dev_pc_40/G VGND 0.89955f ; **FLOATING
+C1544 tapN[13] VGND 0.63101f
+C1545 ring_pair_0/dev_pc_56/G VGND 0.54817f ; **FLOATING
+C1546 ring_pair_0/dev_ns_38/S VGND 0.19788f ; **FLOATING
+C1547 ring_pair_0/dev_pc_73/G VGND 0.91972f ; **FLOATING
+C1548 tapP[5] VGND 0.36815f
+C1549 ring_pair_0/dev_pc_89/G VGND 0.58561f ; **FLOATING
+C1550 ring_pair_0/dev_ps_9/S VGND 0.01292f ; **FLOATING
+C1551 tapN[1] VGND 0.63102f
+C1552 ring_pair_0/dev_ps_17/S VGND 0.01292f ; **FLOATING
+C1553 ring_pair_0/dev_ps_39/S VGND 0.01292f ; **FLOATING
+C1554 ring_pair_0/dev_pc_44/G VGND 0.5992f ; **FLOATING
+C1555 tapN[5] VGND 0.63102f
+C1556 ring_pair_0/dev_pc_28/G VGND 0.93576f ; **FLOATING
+C1557 ring_pair_0/dev_pc_11/G VGND 0.55456f ; **FLOATING
+C1558 ring_pair_0/dev_pc_61/G VGND 0.91972f ; **FLOATING
+C1559 tapP[3] VGND 0.36815f
+C1560 ring_pair_0/dev_pc_77/G VGND 0.54817f ; **FLOATING
+C1561 ring_pair_0/dev_ps_8/S VGND 0.01292f ; **FLOATING
+C1562 ring_pair_0/dev_pc_8/G VGND 0.5616f ; **FLOATING
+C1563 ring_pair_0/dev_ps_16/S VGND 0.01292f ; **FLOATING
+C1564 ring_pair_0/dev_pc_81/G VGND 1.14181f ; **FLOATING
+C1565 tapP[8] VGND 0.36813f
+C1566 ring_pair_0/dev_ns_22/S VGND 0.2006f ; **FLOATING
+C1567 ring_pair_0/dev_pc_32/G VGND 0.55456f ; **FLOATING
+C1568 tapN[3] VGND 0.63102f
+C1569 ring_pair_0/dev_pc_7/G VGND 1.16497f ; **FLOATING
+C1570 tapP[1] VGND 0.36815f
+C1571 ring_pair_0/dev_pc_65/G VGND 0.54817f ; **FLOATING
+C1572 ring_pair_0/dev_ps_15/S VGND 0.01292f ; **FLOATING
+C1573 ring_pair_0/dev_ps_37/S VGND 0.01292f ; **FLOATING
+C1574 tapN[8] VGND 0.63101f
+C1575 ring_pair_0/dev_pc_36/G VGND 1.15546f ; **FLOATING
+C1576 ring_pair_0/dev_pc_53/G VGND 0.54817f ; **FLOATING
+C1577 ring_pair_0/dev_pc_69/G VGND 1.15132f ; **FLOATING
+C1578 tapP[10] VGND 0.36813f
+C1579 ring_pair_0/dev_pc_86/G VGND 0.54819f ; **FLOATING
+.ends
