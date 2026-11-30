@@ -1,4 +1,4 @@
-# tt_um_vishnu1355_vco_dsm: Ring-VCO Delta-Sigma ADC with on-chip shift-add linearization
+Ring-VCO Delta-Sigma ADC with on-chip shift-add linearization
 
 TinyTapeout SKY130, analog 1x2 tile, 2 analog pins (ua[0] = Vin+, ua[1] = Vin-). The datasheet is
 [docs/info.md](docs/info.md).
