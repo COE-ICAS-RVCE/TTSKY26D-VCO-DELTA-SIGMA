@@ -103,4 +103,4 @@ Nominal trim (tt, Vcm about 1.09 V): term 1 = 0b11110, term 2 = 0b11111. Re-trim
 We gratefully acknowledge the Center of Excellence (CoE) in Integrated Circuits and Systems (ICAS) and the
 Department of Electronics and Communication Engineering (ECE) for providing the necessary resources and guidance.
 Special thanks to Dr. H V Ravish Aradhya (HoD - ECE), Dr. M Uttara Kumari (R & D Dean), and Dr. K. N. Subramanya (Principal) for their constant encouragement and support in facilitating
-this Tiny Tapeout SKY26E submission.
+this Tiny Tapeout SKY26D submission.
