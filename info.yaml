@@ -1,7 +1,7 @@
 # Tiny Tapeout project information (analog template, yaml_version 6)
 project: 
   title:        "Ring-VCO Delta-Sigma ADC with on-chip shift-add linearization"
-  author:       "Geetha K S, Vishnu S Bharadwaj, Shreekara H, Yash C Kerure, Srikar Majeti, Shylashree N, RV College of Engineering"
+  author:       "Vishnu S Bharadwaj, Shreekara H, Yash C Kerure, Srikar Majeti, Shylashree N, K S Geetha, RV College of Engineering"
   discord:      "pailwaankiccha4711"        # your discord username
   description:  "Pseudo-differential ring-VCO ADC, sinc2 decimator, shift-add droop fix and cubic corrector on one adder"
   language:     "Analog"  # analog/mixed-signal (custom GDS)
